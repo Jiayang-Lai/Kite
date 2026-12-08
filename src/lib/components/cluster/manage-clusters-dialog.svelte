@@ -6,12 +6,12 @@
 	import ServerIcon from '@lucide/svelte/icons/server';
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 
-	import AddClusterDialog from '$lib/components/cluster/add-cluster-dialog.svelte';
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import type { NewClusterConnection } from '$lib/cluster/cluster-connection-store.svelte';
-	import type { KustoClusterConnection } from '$lib/cluster/connections';
+	import AddClusterDialog from '#lib/components/cluster/add-cluster-dialog.svelte';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import type { NewClusterConnection } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 
 	type ManageClustersDialogProps = {
 		open?: boolean;

@@ -2,7 +2,7 @@
 	import EllipsisIcon from '@lucide/svelte/icons/ellipsis';
 	import type { LucideIcon } from '@lucide/svelte';
 
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
 
 	type SidebarRowOverflowMenuProps = {
 		label: string;

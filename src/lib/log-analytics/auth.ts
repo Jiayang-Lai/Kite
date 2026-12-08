@@ -3,12 +3,12 @@ import type { AccountInfo } from '@azure/msal-browser';
 import type {
 	LogAnalyticsAccountBinding,
 	LogAnalyticsConnectionConfiguration
-} from '$lib/cluster/connections';
+} from '#lib/cluster/connections.js';
 import {
 	AZURE_AUTHENTICATION_PROFILE_ACCOUNT_EVENT,
 	AZURE_AUTHENTICATION_PROFILES_STORAGE_KEY
-} from '$lib/azure-auth/profile-store.svelte';
-import { azureMsalClientManager as logAnalyticsSessionManager } from '$lib/azure-auth/msal-client-manager';
+} from '#lib/azure-auth/profile-store.svelte.js';
+import { azureMsalClientManager as logAnalyticsSessionManager } from '#lib/azure-auth/msal-client-manager.js';
 
 const LEGACY_AZURE_SESSIONS_STORAGE_KEY = 'kite:azure-sessions:v1';
 

@@ -2,10 +2,10 @@ import type {
 	CreateTablePlan,
 	TableMutationPlan,
 	TableSchemaSnapshot
-} from '$lib/kusto/table-management';
-import { compareTableSnapshots, snapshotLoadedTable } from '$lib/kusto/table-management';
-import { cloneMockSchema } from '$lib/cluster/mock-cluster-schema';
-import type { KustoDatabase, KustoDatabaseSchema, KustoTable } from '$lib/types/kusto-schema';
+} from '#lib/kusto/table-management.js';
+import { compareTableSnapshots, snapshotLoadedTable } from '#lib/kusto/table-management.js';
+import { cloneMockSchema } from '#lib/cluster/mock-cluster-schema.js';
+import type { KustoDatabase, KustoDatabaseSchema, KustoTable } from '#lib/types/kusto-schema.js';
 
 function requireDatabase(schema: KustoDatabaseSchema, databaseName: string) {
 	const database = schema[databaseName];

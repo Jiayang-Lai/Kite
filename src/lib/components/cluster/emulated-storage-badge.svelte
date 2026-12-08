@@ -2,9 +2,9 @@
 	import HardDriveIcon from '@lucide/svelte/icons/hard-drive';
 	import MemoryStickIcon from '@lucide/svelte/icons/memory-stick';
 
-	import { Badge } from '$lib/components/ui/badge';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
-	import { cn } from '$lib/utils.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
+	import { cn } from '#lib/utils.js';
 
 	type EmulatedStorageBadgeProps = {
 		storage?: EmulatedStorage;

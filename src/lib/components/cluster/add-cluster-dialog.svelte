@@ -1,14 +1,17 @@
 <script lang="ts">
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import { Input } from '$lib/components/ui/input';
-	import * as Select from '$lib/components/ui/select';
-	import { Textarea } from '$lib/components/ui/textarea';
-	import type { NewClusterConnection } from '$lib/cluster/cluster-connection-store.svelte';
-	import { createStarterMockSchema, normalizeMockSchema } from '$lib/cluster/mock-cluster-schema';
-	import type { EmulatedStorageMode } from '$lib/emulation/storage';
-	import type { KustoClusterConnection } from '$lib/cluster/connections';
-	import { getAzureAuthenticationProfileStore } from '$lib/azure-auth/profile-store.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import * as Select from '#lib/components/ui/select/index.js';
+	import { Textarea } from '#lib/components/ui/textarea/index.js';
+	import type { NewClusterConnection } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import {
+		createStarterMockSchema,
+		normalizeMockSchema
+	} from '#lib/cluster/mock-cluster-schema.js';
+	import type { EmulatedStorageMode } from '#lib/emulation/storage.js';
+	import type { KustoClusterConnection } from '#lib/cluster/connections.js';
+	import { getAzureAuthenticationProfileStore } from '#lib/azure-auth/profile-store.svelte.js';
 
 	const clusterKindOptions: Array<{ value: KustoClusterConnection['kind']; label: string }> = [
 		{ value: 'remote', label: 'Remote' },

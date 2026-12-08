@@ -8,7 +8,7 @@ import {
 	parseAvroTableTemplate,
 	readAvroTableTemplate
 } from './avro-table-template';
-import type { KustoDatabase, KustoTable } from '$lib/types/kusto-schema';
+import type { KustoDatabase, KustoTable } from '#lib/types/kusto-schema.js';
 
 describe('Avro table templates', () => {
 	it('maps an Avro record and its logical and complex fields to a Kusto table draft', async () => {

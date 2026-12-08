@@ -11,8 +11,8 @@ import {
 	createEmulatedStorage,
 	registerEmulatedStorage,
 	unregisterEmulatedStorage
-} from '$lib/emulation/storage';
-import { loadEmulatedSchema } from '$lib/emulation/cluster';
+} from '#lib/emulation/storage.js';
+import { loadEmulatedSchema } from '#lib/emulation/cluster.js';
 
 const sessions = new Map<string, string>();
 

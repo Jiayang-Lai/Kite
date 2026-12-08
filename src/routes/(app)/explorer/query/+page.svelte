@@ -1,5 +1,5 @@
 <script lang="ts">
-	import QueryWorkspace from '$lib/components/query/query-workspace.svelte';
+	import QueryWorkspace from '#lib/components/query/query-workspace.svelte';
 </script>
 
 <QueryWorkspace view="editor" />

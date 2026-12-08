@@ -1,18 +1,18 @@
 <script lang="ts">
 	import LayoutDashboardIcon from '@lucide/svelte/icons/layout-dashboard';
 	import { page } from '$app/state';
-	import AdministrationNavigation from '$lib/components/app/administration-navigation.svelte';
+	import AdministrationNavigation from '#lib/components/app/administration-navigation.svelte';
 	import type {
 		ExplorerExpansionChange,
 		ExplorerExpansionState
-	} from '$lib/cluster/cluster-session.svelte';
-	import ClusterTree from '$lib/components/query/database-explorer/cluster-tree.svelte';
-	import ExplorerSearch from '$lib/components/query/database-explorer/explorer-search.svelte';
-	import RecentQueriesNav from '$lib/components/query/database-explorer/recent-queries-nav.svelte';
-	import SavedQueriesNav from '$lib/components/query/database-explorer/saved-queries-nav.svelte';
-	import * as Sidebar from '$lib/components/ui/sidebar';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-	import { cn } from '$lib/utils';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import ClusterTree from '#lib/components/query/database-explorer/cluster-tree.svelte';
+	import ExplorerSearch from '#lib/components/query/database-explorer/explorer-search.svelte';
+	import RecentQueriesNav from '#lib/components/query/database-explorer/recent-queries-nav.svelte';
+	import SavedQueriesNav from '#lib/components/query/database-explorer/saved-queries-nav.svelte';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+	import { cn } from '#lib/utils.js';
 	import type { ExplorerQuery } from './database-explorer/cluster-explorer-types';
 	import type { ExplorerSelection } from './database-explorer/cluster-explorer-types';
 

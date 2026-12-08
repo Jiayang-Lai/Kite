@@ -72,9 +72,8 @@ jobs:
       - name: Validate the Cloudflare deployment bundle
         run: |
           test -f .svelte-kit/cloudflare/_worker.js
-          test -f .svelte-kit/cloudflare-tmp/manifest.js
+          test -f .svelte-kit/cloudflare-tmp/server.js
           test -f .svelte-kit/output/server/index.js
-          test -f .svelte-kit/tsconfig.json
           test -f .svelte-kit/cloudflare/kql-wasm/_framework/dotnet.js
           oversized_file="$(find .svelte-kit/cloudflare -type f -size +25M -print -quit)"
           test -z "$oversized_file" || {
@@ -91,7 +90,6 @@ jobs:
             .svelte-kit/cloudflare
             .svelte-kit/cloudflare-tmp
             .svelte-kit/output/server
-            .svelte-kit/tsconfig.json
           if-no-files-found: error
           include-hidden-files: true
           retention-days: 90

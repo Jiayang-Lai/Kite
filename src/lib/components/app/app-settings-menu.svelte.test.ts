@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import { AZURE_AUTHENTICATION_PROFILES_STORAGE_KEY } from '$lib/azure-auth/profile-store.svelte';
+import { AZURE_AUTHENTICATION_PROFILES_STORAGE_KEY } from '#lib/azure-auth/profile-store.svelte.js';
 import AppContextWrapper from '../../../../tests/fixtures/app-context-wrapper.svelte';
 import AppSettingsMenu from './app-settings-menu.svelte';
 
@@ -12,7 +12,7 @@ const { signIn, clearAccountCache, signOutEverywhere, stopWaitingForSignOut } = 
 	stopWaitingForSignOut: vi.fn()
 }));
 
-vi.mock('$lib/azure-auth/msal-client-manager', () => ({
+vi.mock('#lib/azure-auth/msal-client-manager.js', () => ({
 	azureMsalClientManager: {
 		signIn,
 		clearAccountCache,

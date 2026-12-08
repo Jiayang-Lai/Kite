@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type { KustoClusterConnection } from '$lib/cluster/connections';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 import { getDatabaseCapabilities } from './database-capabilities';
 
 const remoteCluster: KustoClusterConnection = {

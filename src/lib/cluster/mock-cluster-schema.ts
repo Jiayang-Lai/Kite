@@ -1,6 +1,6 @@
-import { MOCK_DATABASES } from '$lib/data/mock-databases';
-import type { KustoClusterConnection } from '$lib/cluster/connections';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import { MOCK_DATABASES } from '#lib/data/mock-databases.js';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
 	return Boolean(value) && typeof value === 'object' && !Array.isArray(value);

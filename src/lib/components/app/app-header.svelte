@@ -2,8 +2,8 @@
 	import ChevronRightIcon from '@lucide/svelte/icons/chevron-right';
 	import type { Snippet } from 'svelte';
 
-	import { Badge } from '$lib/components/ui/badge';
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 
 	type BreadcrumbItem = {
 		label: string;

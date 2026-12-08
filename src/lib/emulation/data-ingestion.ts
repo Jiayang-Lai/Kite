@@ -1,11 +1,11 @@
-import { startDuckDbFileQuery, type DuckDbRegisteredFileSource } from '$lib/duckdb/lazy-client';
-import { loadEmulatedSchema } from '$lib/emulation/cluster';
-import { qualifyDuckDbTable, quoteDuckDbString } from '$lib/emulation/sql-format';
+import { startDuckDbFileQuery, type DuckDbRegisteredFileSource } from '#lib/duckdb/lazy-client.js';
+import { loadEmulatedSchema } from '#lib/emulation/cluster.js';
+import { qualifyDuckDbTable, quoteDuckDbString } from '#lib/emulation/sql-format.js';
 import {
 	OperationCancelledError,
 	type QueryExecution,
 	type QueryResult
-} from '$lib/types/query-result';
+} from '#lib/types/query-result.js';
 
 export type EmulatedIngestionFormat = 'csv' | 'parquet';
 

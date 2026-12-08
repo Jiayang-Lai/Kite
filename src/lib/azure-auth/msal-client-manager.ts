@@ -2,4 +2,4 @@
 export {
 	LogAnalyticsSessionManager as AzureMsalClientManager,
 	logAnalyticsSessionManager as azureMsalClientManager
-} from '$lib/log-analytics/session-manager';
+} from '#lib/log-analytics/session-manager.js';

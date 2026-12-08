@@ -1,6 +1,6 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { getContext, setContext } from 'svelte';
-import type { LogAnalyticsAccountBinding } from '$lib/cluster/connections';
+import type { LogAnalyticsAccountBinding } from '#lib/cluster/connections.js';
 
 export type AzureAuthenticationProfile = {
 	id: string;

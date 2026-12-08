@@ -1,6 +1,6 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import type { DuckDbFileQueryOptions } from './query-client';
-import { OperationCancelledError, type QueryExecution } from '$lib/types/query-result';
+import { OperationCancelledError, type QueryExecution } from '#lib/types/query-result.js';
 
 export type { DuckDbFileQueryOptions, DuckDbRegisteredFileSource } from './query-client';
 

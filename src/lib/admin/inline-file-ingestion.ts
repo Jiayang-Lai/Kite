@@ -1,5 +1,5 @@
-import type { KustoIngestionConfiguration } from '$lib/cluster/connections';
-import { buildInlineIngestionCommand, getInlineFilePayloadBudget } from '$lib/kusto/ingestion';
+import type { KustoIngestionConfiguration } from '#lib/cluster/connections.js';
+import { buildInlineIngestionCommand, getInlineFilePayloadBudget } from '#lib/kusto/ingestion.js';
 import {
 	formatBytes,
 	hashInlineCsvChunk,
@@ -7,10 +7,10 @@ import {
 	readInlineCsvChunk,
 	readInlineCsvPayload,
 	type InlineCsvPlan
-} from '$lib/kusto/inline-file';
-import { startKustoManagementCommand } from '$lib/kusto/query-client';
-import type { CancellableOperationContext } from '$lib/query/cancellable-operation.svelte';
-import type { QueryExecution, QueryResult } from '$lib/types/query-result';
+} from '#lib/kusto/inline-file.js';
+import { startKustoManagementCommand } from '#lib/kusto/query-client.js';
+import type { CancellableOperationContext } from '#lib/query/cancellable-operation.svelte.js';
+import type { QueryExecution, QueryResult } from '#lib/types/query-result.js';
 import { detectLocalFileFormat, type InlineFileState } from './data-ingestion-workspace';
 
 export const EMULATION_MAX_FILE_BYTES = 512 * 1024 * 1024;

@@ -6,21 +6,21 @@
 		ExplorerExpansionChange,
 		ExplorerExpansionState,
 		QueryTab
-	} from '$lib/cluster/cluster-session.svelte';
-	import DatabaseSchema from '$lib/components/cluster/database-schema.svelte';
-	import ConnectionStatus from '$lib/components/query/connection-status.svelte';
-	import QueryConnectionPlaceholder from '$lib/components/query/query-connection-placeholder.svelte';
-	import QueryEditorSurface from '$lib/components/query/query-editor-surface.svelte';
-	import QueryResults from '$lib/components/query/query-results.svelte';
-	import QueryTabBar from '$lib/components/query/query-tab-bar.svelte';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import DatabaseSchema from '#lib/components/cluster/database-schema.svelte';
+	import ConnectionStatus from '#lib/components/query/connection-status.svelte';
+	import QueryConnectionPlaceholder from '#lib/components/query/query-connection-placeholder.svelte';
+	import QueryEditorSurface from '#lib/components/query/query-editor-surface.svelte';
+	import QueryResults from '#lib/components/query/query-results.svelte';
+	import QueryTabBar from '#lib/components/query/query-tab-bar.svelte';
 	import type {
 		ConnectionStatistics,
 		LanguageServiceStatus
-	} from '$lib/components/query/query-workspace-types';
-	import * as Resizable from '$lib/components/ui/resizable';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+	} from '#lib/components/query/query-workspace-types.js';
+	import * as Resizable from '#lib/components/ui/resizable/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 	type QueryEditorWorkspaceProps = {
 		databaseSchema?: KustoDatabaseSchema;

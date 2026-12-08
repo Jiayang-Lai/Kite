@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import { createDatabaseMutationWorkspace } from '$lib/admin/database-mutation-workspace.svelte';
+import { createDatabaseMutationWorkspace } from '#lib/admin/database-mutation-workspace.svelte.js';
 import AppContextWrapper from '../../../../tests/fixtures/app-context-wrapper.svelte';
 import DatabaseMutationWorkspace from './database-mutation-workspace.svelte';
 

@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import type { ExplorerExpansionState } from '$lib/cluster/cluster-session.svelte';
-import type { KustoDatabase } from '$lib/types/kusto-schema';
+import type { ExplorerExpansionState } from '#lib/cluster/cluster-session.svelte.js';
+import type { KustoDatabase } from '#lib/types/kusto-schema.js';
 import DatabaseSchema from './database-schema.svelte';
 
 const database: KustoDatabase = {

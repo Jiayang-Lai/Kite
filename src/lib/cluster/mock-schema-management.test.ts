@@ -15,8 +15,8 @@ import {
 	buildEditColumnPlan,
 	buildTableMutationPlan,
 	snapshotLoadedTable
-} from '$lib/kusto/table-management';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+} from '#lib/kusto/table-management.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 function createSchema(): KustoDatabaseSchema {
 	return {

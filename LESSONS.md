@@ -67,6 +67,12 @@ The first lessons were written on 2026-10-14, from the fixes released in 0.1.0 (
 - When removing or renaming a test, search the workflows for its title and for the environment variables it reads.
 - Seen 1× (2026-10-14).
 
+**Check build output locally only after deleting the old output.**
+
+- Builds don't clear `.svelte-kit`, so files from an earlier build stay there. #117 (SvelteKit 3) ran Validate's bundle checks locally, and they passed. But adapter-cloudflare 8 writes `cloudflare-tmp/server.js` instead of `cloudflare-tmp/manifest.js`, and a SvelteKit 2 build made while the change was stashed had left `manifest.js` behind. CI builds from a clean checkout, so Validate failed on `test -f .svelte-kit/cloudflare-tmp/manifest.js`.
+- Before checking what a build emits, especially after changing an adapter or the framework, run `rm -rf .svelte-kit build`. Then run the workflow's checks as written, not from memory.
+- Seen 1× (2026-12-08).
+
 ## Dependencies
 
 **Treat a major version of a dependency as a migration, not a bump.**

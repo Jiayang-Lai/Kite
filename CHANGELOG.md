@@ -2,6 +2,12 @@
 
 All notable changes to Kite are recorded here. Kite follows [semantic versioning](https://semver.org/); while the major version is 0, minor releases may include breaking changes. Notes for releases before 0.1.0 are on the [GitHub releases page](https://github.com/Jiayang-Lai/Kite/releases).
 
+## [Unreleased]
+
+### Security
+
+- The query editor now uses DOMPurify 3.5.1, which fixes two `SAFE_FOR_TEMPLATES` bypasses (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j) in the library the editor uses to sanitize hover and suggestion text.
+
 ## [0.1.0]
 
 ### Added

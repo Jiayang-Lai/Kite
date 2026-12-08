@@ -6,8 +6,8 @@
 	import HeartIcon from '@lucide/svelte/icons/heart';
 	import ShieldCheckIcon from '@lucide/svelte/icons/shield-check';
 
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
 </script>
 
 <svelte:head><title>Kite</title></svelte:head>

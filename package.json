@@ -3,9 +3,12 @@
 	"private": true,
 	"version": "0.1.0",
 	"type": "module",
+	"imports": {
+		"#lib/*": "./src/lib/*"
+	},
 	"packageManager": "npm@11.14.1",
 	"engines": {
-		"node": ">=22"
+		"node": ">=22.17"
 	},
 	"scripts": {
 		"generate:avro-table-template-types": "node scripts/generate-avro-table-template-types.mjs",
@@ -47,10 +50,10 @@
 		"@fontsource-variable/inter": "^5.3.0",
 		"@lucide/svelte": "^1.70.0",
 		"@playwright/test": "^1.65.0",
-		"@sveltejs/adapter-auto": "^7.0.1",
-		"@sveltejs/adapter-cloudflare": "^7.2.9",
-		"@sveltejs/adapter-static": "^3.0.10",
-		"@sveltejs/kit": "^2.70.3",
+		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/adapter-cloudflare": "^8.0.2",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tailwindcss/typography": "^0.5.19",
 		"@tailwindcss/vite": "^4.3.4",
@@ -95,6 +98,9 @@
 			"@kusto/language-service-next": "^12.4.0"
 		},
 		"dompurify": "^3.5.1",
+		"runed": {
+			"@sveltejs/kit": "$@sveltejs/kit"
+		},
 		"uuid": "^14.0.3"
 	}
 }

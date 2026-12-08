@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type { QueryResult } from '$lib/types/query-result';
+import type { QueryResult } from '#lib/types/query-result.js';
 import {
 	buildChangeColumnTypePlan,
 	buildCreateTablePlan,

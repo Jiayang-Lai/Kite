@@ -1,12 +1,12 @@
 import * as duckdb from '@duckdb/duckdb-wasm';
 import DUCKDB_BUNDLES from '#kite-duckdb-bundles';
 
-import { getEmulatedStorage, type EmulatedStorage } from '$lib/emulation/storage';
+import { getEmulatedStorage, type EmulatedStorage } from '#lib/emulation/storage.js';
 import {
 	OperationCancelledError,
 	type QueryExecution,
 	type QueryResult
-} from '$lib/types/query-result';
+} from '#lib/types/query-result.js';
 import {
 	quoteDuckDbIdentifier,
 	quoteDuckDbString,

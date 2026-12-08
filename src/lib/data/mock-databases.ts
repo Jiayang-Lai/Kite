@@ -1,4 +1,4 @@
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 export const MOCK_DATABASES: KustoDatabaseSchema = {
 	Samples: {

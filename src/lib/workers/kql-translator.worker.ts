@@ -2,7 +2,7 @@ import type {
 	KqlTranslationResult,
 	KqlTranslatorRequest,
 	KqlTranslatorResponse
-} from '$lib/kql/translator-protocol';
+} from '#lib/kql/translator-protocol.js';
 
 const DOTNET_LOADER_PATH = '/kql-wasm/_framework/dotnet.js';
 const BRIDGE_ASSEMBLY_NAME = 'KqlWasmBridge';

@@ -74,6 +74,7 @@ The first lessons were written on 2026-10-14, from the fixes released in 0.1.0 (
 - A Dependabot pull request for a major version only changes the version. The breaking changes still have to be made in Kite, in the same change, after reading the release's migration guide.
 - #90 to #93 (2026-10-18) each moved one package of vitest or SvelteKit, whose packages only install together, so `npm ci` failed on all four. #98 grouped them. The grouped #99 (vitest 5) and #104 (SvelteKit 3) then installed, but failed on breaking changes: an inline Vitest project now inherits its parent config, locators match exactly, and SvelteKit removed `$lib`.
 - Before merging a major, run `npm run test:ci` and the container build, and search the repository for every API the migration guide names.
+- Done right: the SvelteKit 3 upgrade searched for every module, option and API in the migration guide. It replaced `$lib` and `$app/environment`, moved `tsconfig.json` to `$app/tsconfig`, and ran `npm run test:ci` on both build targets. It also checked a real deploy log before dropping `.svelte-kit/tsconfig.json`, which SvelteKit 3 no longer writes, from the Cloudflare artifact. The log showed Wrangler had never read it.
 - Seen 2× (2026-11-06, 2026-11-10).
 
 **Declare every package Kite imports or takes types from in `package.json`.**

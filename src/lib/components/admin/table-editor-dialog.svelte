@@ -4,15 +4,15 @@
 	import SaveIcon from '@lucide/svelte/icons/save';
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import { Input } from '$lib/components/ui/input';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
-	import * as Select from '$lib/components/ui/select';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import { Textarea } from '$lib/components/ui/textarea';
-	import { createReviewablePlan } from '$lib/admin/reviewable-plan.svelte';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import * as Select from '#lib/components/ui/select/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import { Textarea } from '#lib/components/ui/textarea/index.js';
+	import { createReviewablePlan } from '#lib/admin/reviewable-plan.svelte.js';
 	import {
 		buildTableMutationPlan,
 		formatPlanCommands,
@@ -20,8 +20,8 @@
 		type KustoScalarType,
 		type TableMutationPlan,
 		type TableSchemaSnapshot
-	} from '$lib/kusto/table-management';
-	import type { KustoTable } from '$lib/types/kusto-schema';
+	} from '#lib/kusto/table-management.js';
+	import type { KustoTable } from '#lib/types/kusto-schema.js';
 
 	type NewColumnDraft = {
 		id: number;

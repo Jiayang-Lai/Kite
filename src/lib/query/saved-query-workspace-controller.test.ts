@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { createClusterSession } from '$lib/cluster/cluster-session.svelte';
-import type { SavedQuery, SavedQueryStore } from '$lib/query/saved-query-store.svelte';
+import { createClusterSession } from '#lib/cluster/cluster-session.svelte.js';
+import type { SavedQuery, SavedQueryStore } from '#lib/query/saved-query-store.svelte.js';
 import {
 	createSavedQueryWorkspaceController,
 	type SavedQueryWorkspaceState

@@ -5,8 +5,10 @@ const ingestionMocks = vi.hoisted(() => ({
 	startFileQuery: vi.fn()
 }));
 
-vi.mock('$lib/emulation/cluster', () => ({ loadEmulatedSchema: ingestionMocks.loadSchema }));
-vi.mock('$lib/duckdb/lazy-client', () => ({ startDuckDbFileQuery: ingestionMocks.startFileQuery }));
+vi.mock('#lib/emulation/cluster.js', () => ({ loadEmulatedSchema: ingestionMocks.loadSchema }));
+vi.mock('#lib/duckdb/lazy-client.js', () => ({
+	startDuckDbFileQuery: ingestionMocks.startFileQuery
+}));
 
 import {
 	buildEmulatedIngestionSql,

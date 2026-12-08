@@ -85,7 +85,7 @@ async function createWorker() {
 
 	const version = lifecycleVersion;
 	const { default: KqlTranslatorWorker } =
-		(await import('$lib/workers/kql-translator.worker?worker')) as {
+		(await import('#lib/workers/kql-translator.worker.js?worker')) as {
 			default: TranslatorWorkerConstructor;
 		};
 	const worker = new KqlTranslatorWorker();

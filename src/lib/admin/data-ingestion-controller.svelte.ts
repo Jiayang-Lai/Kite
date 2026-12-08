@@ -6,26 +6,26 @@ import {
 	resolveIngestionSourceLocations,
 	type IngestionSourceMode,
 	type InlineFileState
-} from '$lib/admin/data-ingestion-workspace';
+} from '#lib/admin/data-ingestion-workspace.js';
 import {
 	createInlineFileIngestionExecutor,
 	scanInlineCsvText,
 	scanInlineIngestionFile
-} from '$lib/admin/inline-file-ingestion';
+} from '#lib/admin/inline-file-ingestion.js';
 import {
 	formatIngestionError,
 	startIngestion,
 	type IngestionRequest
-} from '$lib/admin/ingestion-adapter';
-import type { KustoIngestionConfiguration } from '$lib/cluster/connections';
-import type { EmulatedIngestionRequest } from '$lib/emulation/data-ingestion';
-import type { MountedFileFormat } from '$lib/kusto/ingestion';
-import { compareCsvShape } from '$lib/kusto/ingestion-guardrails';
-import { formatBytes, type InlineCsvPlan } from '$lib/kusto/inline-file';
-import { getErrorMessage } from '$lib/query/error-message';
-import { createCancellableOperation } from '$lib/query/cancellable-operation.svelte';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import { isOperationCancelled, type QueryResult } from '$lib/types/query-result';
+} from '#lib/admin/ingestion-adapter.js';
+import type { KustoIngestionConfiguration } from '#lib/cluster/connections.js';
+import type { EmulatedIngestionRequest } from '#lib/emulation/data-ingestion.js';
+import type { MountedFileFormat } from '#lib/kusto/ingestion.js';
+import { compareCsvShape } from '#lib/kusto/ingestion-guardrails.js';
+import { formatBytes, type InlineCsvPlan } from '#lib/kusto/inline-file.js';
+import { getErrorMessage } from '#lib/query/error-message.js';
+import { createCancellableOperation } from '#lib/query/cancellable-operation.svelte.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import { isOperationCancelled, type QueryResult } from '#lib/types/query-result.js';
 
 export const INLINE_DATA_MAX_LENGTH = 100_000;
 const INLINE_DATA_SCAN_DEBOUNCE_MS = 300;

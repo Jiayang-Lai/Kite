@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import type { InlineCsvPlan } from '$lib/kusto/inline-file';
+import type { InlineCsvPlan } from '#lib/kusto/inline-file.js';
 import {
 	detectLocalFileFormat,
 	getInlineFileStatusLabel,

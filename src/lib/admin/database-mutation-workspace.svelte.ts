@@ -2,21 +2,21 @@ import type {
 	ColumnMutationAction,
 	DatabaseMutationAction,
 	DatabaseMutationRequest
-} from '$lib/admin/mutation-contracts';
-import type { TableSchemaSnapshot } from '$lib/kusto/table-management';
-import type { KustoColumn, KustoTable } from '$lib/types/kusto-schema';
-import type { KustoDatabase, KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import type { ClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-import { getConnectionCapabilities } from '$lib/cluster/connection-capabilities';
+} from '#lib/admin/mutation-contracts.js';
+import type { TableSchemaSnapshot } from '#lib/kusto/table-management.js';
+import type { KustoColumn, KustoTable } from '#lib/types/kusto-schema.js';
+import type { KustoDatabase, KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import type { ClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+import { getConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
 import { createDatabaseMutationController } from './database-mutation-controller.svelte';
 import { PartialSchemaMutationError } from './schema-mutation-adapter';
-import { getErrorMessage } from '$lib/query/error-message';
-import { isOperationCancelled } from '$lib/types/query-result';
+import { getErrorMessage } from '#lib/query/error-message.js';
+import { isOperationCancelled } from '#lib/types/query-result.js';
 import {
 	snapshotLoadedTable,
 	type CreateTablePlan,
 	type TableMutationPlan
-} from '$lib/kusto/table-management';
+} from '#lib/kusto/table-management.js';
 import { tick } from 'svelte';
 
 /** The request in flight; starting one supersedes any other, so at most one runs. */

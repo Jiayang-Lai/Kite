@@ -4,12 +4,12 @@ import {
 	deletePersistentDuckDbStorage,
 	disposeDuckDb,
 	executeDuckDbSql
-} from '$lib/duckdb/query-client';
+} from '#lib/duckdb/query-client.js';
 import {
 	createEmulatedStorage,
 	registerEmulatedStorage,
 	unregisterEmulatedStorage
-} from '$lib/emulation/storage';
+} from '#lib/emulation/storage.js';
 import { startEmulatedIngestion, type EmulatedIngestionSource } from './data-ingestion';
 import { createEmulatedTable } from './schema-management';
 import { qualifyDuckDbTable } from './sql-format';

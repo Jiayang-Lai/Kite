@@ -2,40 +2,40 @@
 	import { goto } from '$app/navigation';
 	import { onMount, tick } from 'svelte';
 
-	import AppHeader from '$lib/components/app/app-header.svelte';
-	import AppShell from '$lib/components/app/app-shell.svelte';
-	import ClusterConnectionSelector from '$lib/components/cluster/cluster-connection-selector.svelte';
-	import ConnectionFailureDialog from '$lib/components/cluster/connection-failure-dialog.svelte';
-	import DatabaseExplorer from '$lib/components/query/database-explorer.svelte';
+	import AppHeader from '#lib/components/app/app-header.svelte';
+	import AppShell from '#lib/components/app/app-shell.svelte';
+	import ClusterConnectionSelector from '#lib/components/cluster/cluster-connection-selector.svelte';
+	import ConnectionFailureDialog from '#lib/components/cluster/connection-failure-dialog.svelte';
+	import DatabaseExplorer from '#lib/components/query/database-explorer.svelte';
 	import type {
 		ExplorerQuery,
 		ExplorerSelection
-	} from '$lib/components/query/database-explorer/cluster-explorer-types';
-	import SaveQueryDialog from '$lib/components/query/save-query-dialog.svelte';
-	import type { LanguageServiceStatus } from '$lib/components/query/query-workspace-types';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import { createConfirmationPrompt } from '$lib/app/confirmation-prompt.svelte';
-	import ConfirmationPromptDialog from '$lib/components/shared/confirmation-prompt-dialog.svelte';
+	} from '#lib/components/query/database-explorer/cluster-explorer-types.js';
+	import SaveQueryDialog from '#lib/components/query/save-query-dialog.svelte';
+	import type { LanguageServiceStatus } from '#lib/components/query/query-workspace-types.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import { createConfirmationPrompt } from '#lib/app/confirmation-prompt.svelte.js';
+	import ConfirmationPromptDialog from '#lib/components/shared/confirmation-prompt-dialog.svelte';
 	import {
 		getClusterSession,
 		type ExplorerExpansionChange,
 		type QueryTab
-	} from '$lib/cluster/cluster-session.svelte';
-	import { createConnectionRuntime } from '$lib/cluster/cluster-runtime';
-	import { getConnectionCapabilities } from '$lib/cluster/connection-capabilities';
-	import { getClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-	import { usesBuiltInMockCatalog } from '$lib/cluster/mock-cluster-schema';
-	import { MOCK_RECENT_QUERIES, MOCK_SAVED_QUERIES } from '$lib/data/mock-queries';
-	import { disposeKqlTranslator } from '$lib/kql/wasm-translator';
-	import { getRecentQueryStore } from '$lib/query/recent-query-store.svelte';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import { createConnectionRuntime } from '#lib/cluster/cluster-runtime.js';
+	import { getConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
+	import { getClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import { usesBuiltInMockCatalog } from '#lib/cluster/mock-cluster-schema.js';
+	import { MOCK_RECENT_QUERIES, MOCK_SAVED_QUERIES } from '#lib/data/mock-queries.js';
+	import { disposeKqlTranslator } from '#lib/kql/wasm-translator.js';
+	import { getRecentQueryStore } from '#lib/query/recent-query-store.svelte.js';
 	import {
 		createSavedQueryWorkspaceController,
 		type SavedQueryWorkspaceState
-	} from '$lib/query/saved-query-workspace-controller';
-	import { createConnectionLifecycleController } from '$lib/query/connection-lifecycle-controller.svelte';
-	import { createQueryExecutionController } from '$lib/query/query-execution-controller.svelte';
-	import { createQueryTabController } from '$lib/query/query-tab-controller.svelte';
-	import { getSavedQueryStore } from '$lib/query/saved-query-store.svelte';
+	} from '#lib/query/saved-query-workspace-controller.js';
+	import { createConnectionLifecycleController } from '#lib/query/connection-lifecycle-controller.svelte.js';
+	import { createQueryExecutionController } from '#lib/query/query-execution-controller.svelte.js';
+	import { createQueryTabController } from '#lib/query/query-tab-controller.svelte.js';
+	import { getSavedQueryStore } from '#lib/query/saved-query-store.svelte.js';
 
 	type QueryWorkspaceView = 'overview' | 'editor' | 'saved-queries';
 
@@ -45,13 +45,13 @@
 
 	let { view = 'editor' }: QueryWorkspaceProps = $props();
 	const explorerHeroModule = $derived(
-		view === 'overview' ? import('$lib/components/explorer/explorer-hero.svelte') : undefined
+		view === 'overview' ? import('#lib/components/explorer/explorer-hero.svelte') : undefined
 	);
 	const savedQueriesPageModule = $derived(
-		view === 'saved-queries' ? import('$lib/components/query/saved-queries-page.svelte') : undefined
+		view === 'saved-queries' ? import('#lib/components/query/saved-queries-page.svelte') : undefined
 	);
 	const queryEditorWorkspaceModule = $derived(
-		view === 'editor' ? import('$lib/components/query/query-editor-workspace.svelte') : undefined
+		view === 'editor' ? import('#lib/components/query/query-editor-workspace.svelte') : undefined
 	);
 	const clusterConnectionStore = getClusterConnectionStore();
 	const clusters = $derived(clusterConnectionStore.clusters);

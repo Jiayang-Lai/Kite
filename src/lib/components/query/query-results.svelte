@@ -4,15 +4,15 @@
 	import ChevronUpIcon from '@lucide/svelte/icons/chevron-up';
 	import Rows3Icon from '@lucide/svelte/icons/rows-3';
 
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import ResultTable from '$lib/components/query/result-table.svelte';
-	import { getQueryDetails } from '$lib/query/query-details';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import * as Tabs from '$lib/components/ui/tabs';
-	import type { QueryResult } from '$lib/types/query-result';
-	import { cn } from '$lib/utils';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import ResultTable from '#lib/components/query/result-table.svelte';
+	import { getQueryDetails } from '#lib/query/query-details.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import * as Tabs from '#lib/components/ui/tabs/index.js';
+	import type { QueryResult } from '#lib/types/query-result.js';
+	import { cn } from '#lib/utils.js';
 
 	type QueryResultsProps = {
 		/** Most recently completed primary Kusto result. */

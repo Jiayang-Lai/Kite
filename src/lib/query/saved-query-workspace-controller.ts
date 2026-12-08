@@ -1,5 +1,5 @@
-import type { ClusterSession, QueryTab } from '$lib/cluster/cluster-session.svelte';
-import type { SavedQueryStore } from '$lib/query/saved-query-store.svelte';
+import type { ClusterSession, QueryTab } from '#lib/cluster/cluster-session.svelte.js';
+import type { SavedQueryStore } from '#lib/query/saved-query-store.svelte.js';
 
 type WorkspaceQuery = {
 	id?: string;

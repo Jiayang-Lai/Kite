@@ -8,13 +8,13 @@ const emulationMocks = vi.hoisted(() => ({
 	mutateEmulatedTable: vi.fn()
 }));
 
-vi.mock('$lib/emulation/schema-management', () => emulationMocks);
+vi.mock('#lib/emulation/schema-management.js', () => emulationMocks);
 
 import { createSchemaMutationAdapter, PartialSchemaMutationError } from './schema-mutation-adapter';
-import { buildEditColumnPlan, buildTableMutationPlan } from '$lib/kusto/table-management';
-import type { KustoClusterConnection } from '$lib/cluster/connections';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import type { QueryResult } from '$lib/types/query-result';
+import { buildEditColumnPlan, buildTableMutationPlan } from '#lib/kusto/table-management.js';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import type { QueryResult } from '#lib/types/query-result.js';
 
 const snapshot = {
 	databaseName: 'Analytics',

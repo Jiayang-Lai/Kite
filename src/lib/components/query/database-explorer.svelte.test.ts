@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import { MOCK_DATABASES } from '$lib/data/mock-databases';
+import { MOCK_DATABASES } from '#lib/data/mock-databases.js';
 import AppContextWrapper from '../../../../tests/fixtures/app-context-wrapper.svelte';
 import DatabaseExplorer from './database-explorer.svelte';
 

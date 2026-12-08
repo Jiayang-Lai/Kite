@@ -3,10 +3,10 @@ import {
 	executeDuckDbSql,
 	getDuckDbInternalCatalogName,
 	isPersistentDuckDbSession
-} from '$lib/duckdb/lazy-client';
-import { translateKqlToSql } from '$lib/kql/wasm-translator';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import { OperationCancelledError, type QueryExecution } from '$lib/types/query-result';
+} from '#lib/duckdb/lazy-client.js';
+import { translateKqlToSql } from '#lib/kql/wasm-translator.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import { OperationCancelledError, type QueryExecution } from '#lib/types/query-result.js';
 import { quoteDuckDbIdentifier } from './sql-format';
 
 export { quoteDuckDbIdentifier } from './sql-format';

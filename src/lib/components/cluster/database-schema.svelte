@@ -12,19 +12,19 @@
 	import type {
 		ExplorerExpansionChange,
 		ExplorerExpansionState
-	} from '$lib/cluster/cluster-session.svelte';
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import { Input } from '$lib/components/ui/input';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
 	import type {
 		KustoColumn,
 		KustoDatabase,
 		KustoFunction,
 		KustoTable
-	} from '$lib/types/kusto-schema';
-	import { cn } from '$lib/utils';
+	} from '#lib/types/kusto-schema.js';
+	import { cn } from '#lib/utils.js';
 
 	type DatabaseSchemaProps = {
 		/** Database whose tables and columns are displayed. */

@@ -24,18 +24,18 @@
 	 * Thin Svelte host for the Monaco-Kusto ESM integration.
 	 *
 	 * Runtime bootstrapping, Kusto documentation, and worker-schema serialization
-	 * live in `$lib/kusto`. This component owns only Svelte bindings, Monaco model
+	 * live in `#lib/kusto`. This component owns only Svelte bindings, Monaco model
 	 * lifecycle, and applying the selected database schema to the public worker API.
 	 */
 	import { onMount } from 'svelte';
 
-	import { Spinner } from '$lib/components/ui/spinner';
-	import { registerDocumentationHoverProvider } from '$lib/kusto/documentation';
-	import { type KustoApi, loadKustoRuntime, type MonacoApi } from '$lib/kusto/runtime';
-	import { createKustoSchema, getKustoDatabase } from '$lib/kusto/schema';
-	import { retainKustoWorker } from '$lib/kusto/worker-lifecycle';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-	import { cn } from '$lib/utils';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import { registerDocumentationHoverProvider } from '#lib/kusto/documentation.js';
+	import { type KustoApi, loadKustoRuntime, type MonacoApi } from '#lib/kusto/runtime.js';
+	import { createKustoSchema, getKustoDatabase } from '#lib/kusto/schema.js';
+	import { retainKustoWorker } from '#lib/kusto/worker-lifecycle.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+	import { cn } from '#lib/utils.js';
 
 	type MonacoEditor =
 		import('monaco-editor/esm/vs/editor/editor.api.js').editor.IStandaloneCodeEditor;

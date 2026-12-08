@@ -5,7 +5,7 @@
 	import UploadIcon from '@lucide/svelte/icons/upload';
 	import { page } from '$app/state';
 
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 
 	const isOverviewPage = $derived(page.url.pathname === '/admin');
 	const isCommandsPage = $derived(page.url.pathname === '/admin/commands');

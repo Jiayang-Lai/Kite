@@ -8,23 +8,23 @@ const lifecycleMocks = vi.hoisted(() => ({
 	releaseClusterRuntime: vi.fn<(clusterId: string) => Promise<void>>()
 }));
 
-vi.mock('$lib/cluster/cluster-runtime', () => ({
+vi.mock('#lib/cluster/cluster-runtime.js', () => ({
 	createConnectionRuntime: lifecycleMocks.createConnectionRuntime,
 	releaseClusterRuntime: lifecycleMocks.releaseClusterRuntime
 }));
-vi.mock('$lib/duckdb/storage', () => ({
+vi.mock('#lib/duckdb/storage.js', () => ({
 	deletePersistentDuckDbStorage: lifecycleMocks.deletePersistentDuckDbStorage
 }));
-vi.mock('$lib/cluster/active-cluster-preference', () => ({
+vi.mock('#lib/cluster/active-cluster-preference.js', () => ({
 	getPersistedActiveClusterId: lifecycleMocks.getPersistedActiveClusterId,
 	persistActiveClusterId: lifecycleMocks.persistActiveClusterId
 }));
 
-import type { ConfirmAction } from '$lib/app/confirmation-prompt.svelte';
-import { createClusterSession } from '$lib/cluster/cluster-session.svelte';
-import type { ClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-import type { KustoClusterConnection } from '$lib/cluster/connections';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { ConfirmAction } from '#lib/app/confirmation-prompt.svelte.js';
+import { createClusterSession } from '#lib/cluster/cluster-session.svelte.js';
+import type { ClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 import { createConnectionLifecycleController } from './connection-lifecycle-controller.svelte';
 
 const firstCluster: KustoClusterConnection = {

@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import type { TableSchemaSnapshot } from '$lib/kusto/table-management';
+import type { TableSchemaSnapshot } from '#lib/kusto/table-management.js';
 import AppContextWrapper from '../../../../tests/fixtures/app-context-wrapper.svelte';
 import TableEditorDialog from './table-editor-dialog.svelte';
 

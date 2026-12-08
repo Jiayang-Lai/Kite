@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import type {
 	LogAnalyticsQueryErrorResponse,
 	LogAnalyticsQueryStatistics
-} from '$lib/types/log-analytics';
+} from '#lib/types/log-analytics.js';
 
 vi.mock('./auth', () => ({ acquireLogAnalyticsToken: vi.fn(async () => 'access-token') }));
 

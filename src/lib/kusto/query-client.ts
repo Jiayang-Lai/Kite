@@ -4,10 +4,10 @@ import {
 	type CancellableExecution,
 	type QueryExecution,
 	type QueryResult
-} from '$lib/types/query-result';
-import { normalizeResultValue } from '$lib/query/result-value';
+} from '#lib/types/query-result.js';
+import { normalizeResultValue } from '#lib/query/result-value.js';
 import { Client as KustoClient, ClientRequestProperties } from 'azure-kusto-data';
-import { getErrorMessage } from '$lib/query/error-message';
+import { getErrorMessage } from '#lib/query/error-message.js';
 
 const SERVER_TIMEOUT_MS = 60_000;
 const CLIENT_TIMEOUT_MS = 90_000;

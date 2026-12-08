@@ -2,14 +2,14 @@ import {
 	disposeAllDuckDbSessions,
 	disposeDuckDb,
 	disposeInactiveDuckDbSessions
-} from '$lib/duckdb/lazy-client';
-import { loadEmulatedSchema, startEmulatedQuery } from '$lib/emulation/cluster';
-import { registerEmulatedStorage } from '$lib/emulation/storage';
-import { loadBackendSchema } from '$lib/kusto/backend-schema';
-import { startKustoQuery } from '$lib/kusto/query-client';
-import { loadLogAnalyticsSchema, startLogAnalyticsQuery } from '$lib/log-analytics/client';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import type { QueryExecution } from '$lib/types/query-result';
+} from '#lib/duckdb/lazy-client.js';
+import { loadEmulatedSchema, startEmulatedQuery } from '#lib/emulation/cluster.js';
+import { registerEmulatedStorage } from '#lib/emulation/storage.js';
+import { loadBackendSchema } from '#lib/kusto/backend-schema.js';
+import { startKustoQuery } from '#lib/kusto/query-client.js';
+import { loadLogAnalyticsSchema, startLogAnalyticsQuery } from '#lib/log-analytics/client.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import type { QueryExecution } from '#lib/types/query-result.js';
 import { getConnectionCapabilities, type ConnectionCapabilities } from './connection-capabilities';
 import type { ClusterConnectionOfKind, ClusterKind, KustoClusterConnection } from './connections';
 import { getMockClusterSchema } from './mock-cluster-schema';

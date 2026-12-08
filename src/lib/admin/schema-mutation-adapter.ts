@@ -1,9 +1,9 @@
-import type { ClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
+import type { ClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
 import type {
 	ClusterConnectionOfKind,
 	ClusterKind,
 	KustoClusterConnection
-} from '$lib/cluster/connections';
+} from '#lib/cluster/connections.js';
 import {
 	applyMockCreateDatabase,
 	applyMockCreateTable,
@@ -11,19 +11,19 @@ import {
 	applyMockDropTable,
 	applyMockRenameDatabase,
 	applyMockTableMutation
-} from '$lib/cluster/mock-schema-management';
+} from '#lib/cluster/mock-schema-management.js';
 import {
 	createEmulatedDatabase,
 	createEmulatedTable,
 	dropEmulatedDatabase,
 	dropEmulatedTable,
 	mutateEmulatedTable
-} from '$lib/emulation/schema-management';
-import { quoteKustoEntity, quoteKustoString } from '$lib/kusto/command-format';
+} from '#lib/emulation/schema-management.js';
+import { quoteKustoEntity, quoteKustoString } from '#lib/kusto/command-format.js';
 import {
 	startKustoManagementCommand,
 	startKustoReadOnlyManagementCommandBatch
-} from '$lib/kusto/query-client';
+} from '#lib/kusto/query-client.js';
 import {
 	buildDropTableCommand,
 	buildTablePreflightCommands,
@@ -33,10 +33,10 @@ import {
 	type TableMutationPlan,
 	type TableSchemaSnapshot,
 	type TableSnapshotConflict
-} from '$lib/kusto/table-management';
-import type { CancellableExecution } from '$lib/types/query-result';
+} from '#lib/kusto/table-management.js';
+import type { CancellableExecution } from '#lib/types/query-result.js';
 
-import type { DatabaseMutationAction } from '$lib/admin/mutation-contracts';
+import type { DatabaseMutationAction } from '#lib/admin/mutation-contracts.js';
 type MockSchemaStore = Pick<ClusterConnectionStore, 'updateMockSchema'>;
 
 type ExecutionStarters = {

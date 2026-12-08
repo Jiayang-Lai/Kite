@@ -1,4 +1,4 @@
-import type { KustoDatabase, KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { KustoDatabase, KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 import { Client as KustoClient, type KustoResultRow } from 'azure-kusto-data';
 
 type ShowColumn = {

@@ -1,29 +1,29 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { onDestroy } from 'svelte';
-	import AppHeader from '$lib/components/app/app-header.svelte';
-	import AppShell from '$lib/components/app/app-shell.svelte';
-	import ClusterConnectionSelector from '$lib/components/cluster/cluster-connection-selector.svelte';
-	import ConnectionFailureDialog from '$lib/components/cluster/connection-failure-dialog.svelte';
-	import DatabaseExplorer from '$lib/components/query/database-explorer.svelte';
-	import { Spinner } from '$lib/components/ui/spinner';
+	import AppHeader from '#lib/components/app/app-header.svelte';
+	import AppShell from '#lib/components/app/app-shell.svelte';
+	import ClusterConnectionSelector from '#lib/components/cluster/cluster-connection-selector.svelte';
+	import ConnectionFailureDialog from '#lib/components/cluster/connection-failure-dialog.svelte';
+	import DatabaseExplorer from '#lib/components/query/database-explorer.svelte';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
 	import type {
 		ExplorerQuery,
 		ExplorerSelection
-	} from '$lib/components/query/database-explorer/cluster-explorer-types';
-	import { createConfirmationPrompt } from '$lib/app/confirmation-prompt.svelte';
-	import ConfirmationPromptDialog from '$lib/components/shared/confirmation-prompt-dialog.svelte';
+	} from '#lib/components/query/database-explorer/cluster-explorer-types.js';
+	import { createConfirmationPrompt } from '#lib/app/confirmation-prompt.svelte.js';
+	import ConfirmationPromptDialog from '#lib/components/shared/confirmation-prompt-dialog.svelte';
 	import {
 		getClusterSession,
 		type ExplorerExpansionChange
-	} from '$lib/cluster/cluster-session.svelte';
-	import { getClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-	import { createConnectionLifecycleController } from '$lib/query/connection-lifecycle-controller.svelte';
-	import { getConnectionCapabilities } from '$lib/cluster/connection-capabilities';
-	import { usesBuiltInMockCatalog } from '$lib/cluster/mock-cluster-schema';
-	import { MOCK_RECENT_QUERIES, MOCK_SAVED_QUERIES } from '$lib/data/mock-queries';
-	import { getRecentQueryStore } from '$lib/query/recent-query-store.svelte';
-	import { getSavedQueryStore } from '$lib/query/saved-query-store.svelte';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import { getClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import { createConnectionLifecycleController } from '#lib/query/connection-lifecycle-controller.svelte.js';
+	import { getConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
+	import { usesBuiltInMockCatalog } from '#lib/cluster/mock-cluster-schema.js';
+	import { MOCK_RECENT_QUERIES, MOCK_SAVED_QUERIES } from '#lib/data/mock-queries.js';
+	import { getRecentQueryStore } from '#lib/query/recent-query-store.svelte.js';
+	import { getSavedQueryStore } from '#lib/query/saved-query-store.svelte.js';
 
 	type AdminView = 'overview' | 'commands' | 'databases' | 'ingestion';
 
@@ -33,19 +33,19 @@
 
 	let { view = 'overview' }: AdminWorkspaceProps = $props();
 	const adminHeroModule = $derived(
-		view === 'overview' ? import('$lib/components/admin/admin-hero.svelte') : undefined
+		view === 'overview' ? import('#lib/components/admin/admin-hero.svelte') : undefined
 	);
 	const databaseManagementModule = $derived(
-		view === 'databases' ? import('$lib/components/admin/database-management.svelte') : undefined
+		view === 'databases' ? import('#lib/components/admin/database-management.svelte') : undefined
 	);
 	const managementCommandModule = $derived(
 		view === 'commands'
-			? import('$lib/components/admin/management-command-workspace.svelte')
+			? import('#lib/components/admin/management-command-workspace.svelte')
 			: undefined
 	);
 	const dataIngestionModule = $derived(
 		view === 'ingestion'
-			? import('$lib/components/admin/data-ingestion-workspace.svelte')
+			? import('#lib/components/admin/data-ingestion-workspace.svelte')
 			: undefined
 	);
 	const clusterConnectionStore = getClusterConnectionStore();

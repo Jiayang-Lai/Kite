@@ -8,7 +8,7 @@ import {
 import type {
 	LogAnalyticsAccountBinding,
 	LogAnalyticsConnectionConfiguration
-} from '$lib/cluster/connections';
+} from '#lib/cluster/connections.js';
 
 export const LOG_ANALYTICS_SCOPE = 'https://api.loganalytics.io/.default';
 

@@ -1,6 +1,6 @@
-import type { KiteAvroTableTemplate } from '$lib/generated/kite-avro-table-template';
-import type { KustoScalarType, NewTableColumn } from '$lib/kusto/table-management';
-import type { KustoDatabase, KustoTable } from '$lib/types/kusto-schema';
+import type { KiteAvroTableTemplate } from '#lib/generated/kite-avro-table-template.js';
+import type { KustoScalarType, NewTableColumn } from '#lib/kusto/table-management.js';
+import type { KustoDatabase, KustoTable } from '#lib/types/kusto-schema.js';
 import { validateAvroSchema } from './avro-schema';
 
 export const MAX_AVRO_TABLE_TEMPLATE_BYTES = 256 * 1024;

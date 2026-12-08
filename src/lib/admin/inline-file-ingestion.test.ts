@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 
-import type { CancellableOperationContext } from '$lib/query/cancellable-operation.svelte';
-import type { QueryResult } from '$lib/types/query-result';
+import type { CancellableOperationContext } from '#lib/query/cancellable-operation.svelte.js';
+import type { QueryResult } from '#lib/types/query-result.js';
 import {
 	createInlineFileIngestionExecutor,
 	scanInlineCsvText,

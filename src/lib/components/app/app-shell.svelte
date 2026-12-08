@@ -1,9 +1,9 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 
-	import { getAppShellState } from '$lib/app/app-shell-state.svelte';
-	import AppSettingsMenu from '$lib/components/app/app-settings-menu.svelte';
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import { getAppShellState } from '#lib/app/app-shell-state.svelte.js';
+	import AppSettingsMenu from '#lib/components/app/app-settings-menu.svelte';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 
 	type AppShellProps = {
 		sidebarHeader?: Snippet;

@@ -4,11 +4,11 @@ const adapterMocks = vi.hoisted(() => ({
 	createSchemaMutationAdapter: vi.fn()
 }));
 
-vi.mock('$lib/admin/schema-mutation-adapter', () => ({
+vi.mock('#lib/admin/schema-mutation-adapter.js', () => ({
 	createSchemaMutationAdapter: adapterMocks.createSchemaMutationAdapter
 }));
 
-import type { KustoClusterConnection } from '$lib/cluster/connections';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 import { createDatabaseMutationController } from './database-mutation-controller.svelte';
 
 type AdapterOptions = {

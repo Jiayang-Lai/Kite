@@ -120,7 +120,6 @@ jobs:
           test -f .svelte-kit/cloudflare/_worker.js
           test -f .svelte-kit/cloudflare-tmp/manifest.js
           test -f .svelte-kit/output/server/index.js
-          test -f .svelte-kit/tsconfig.json
           test -f .svelte-kit/cloudflare/kql-wasm/_framework/dotnet.js
           duckdb_runtime_wasm="$(find .svelte-kit/cloudflare -type f \( -name 'duckdb-eh*.wasm' -o -name 'duckdb-mvp*.wasm' \) -print -quit)"
           test -z "$duckdb_runtime_wasm" || {
@@ -141,7 +140,6 @@ jobs:
             .svelte-kit/cloudflare
             .svelte-kit/cloudflare-tmp
             .svelte-kit/output/server
-            .svelte-kit/tsconfig.json
           if-no-files-found: error
           include-hidden-files: true
           retention-days: 7

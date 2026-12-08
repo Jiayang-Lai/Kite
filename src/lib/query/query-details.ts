@@ -1,4 +1,4 @@
-import type { QueryResult } from '$lib/types/query-result';
+import type { QueryResult } from '#lib/types/query-result.js';
 
 export type QueryDetail = {
 	label: string;

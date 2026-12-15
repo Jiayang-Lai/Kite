@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import type { QueryTab } from '$lib/cluster/cluster-session.svelte';
+import type { QueryTab } from '#lib/cluster/cluster-session.svelte.js';
 
 import QueryEditorSurface from './query-editor-surface.svelte';
 

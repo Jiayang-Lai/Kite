@@ -7,12 +7,12 @@
 	import TablePropertiesIcon from '@lucide/svelte/icons/table-properties';
 	import { Collapsible, Popover } from 'bits-ui';
 
-	import { Input } from '$lib/components/ui/input';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 	import type { ClusterTreeProps } from './cluster-explorer-types';
 	import VirtualizedSchemaObjectList from './virtualized-schema-object-list.svelte';
-	import { cn } from '$lib/utils';
+	import { cn } from '#lib/utils.js';
 
 	let {
 		databases,

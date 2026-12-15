@@ -15,25 +15,25 @@ const runtimeMocks = vi.hoisted(() => ({
 	startLogAnalyticsQuery: vi.fn()
 }));
 
-vi.mock('$lib/duckdb/lazy-client', () => ({
+vi.mock('#lib/duckdb/lazy-client.js', () => ({
 	disposeAllDuckDbSessions: runtimeMocks.disposeAllDuckDbSessions,
 	disposeDuckDb: runtimeMocks.disposeDuckDb,
 	disposeInactiveDuckDbSessions: runtimeMocks.disposeInactiveDuckDbSessions
 }));
-vi.mock('$lib/emulation/cluster', () => ({
+vi.mock('#lib/emulation/cluster.js', () => ({
 	loadEmulatedSchema: runtimeMocks.loadEmulatedSchema,
 	startEmulatedQuery: runtimeMocks.startEmulatedQuery
 }));
-vi.mock('$lib/emulation/storage', () => ({
+vi.mock('#lib/emulation/storage.js', () => ({
 	registerEmulatedStorage: runtimeMocks.registerEmulatedStorage
 }));
-vi.mock('$lib/kusto/backend-schema', () => ({
+vi.mock('#lib/kusto/backend-schema.js', () => ({
 	loadBackendSchema: runtimeMocks.loadBackendSchema
 }));
-vi.mock('$lib/kusto/query-client', () => ({
+vi.mock('#lib/kusto/query-client.js', () => ({
 	startKustoQuery: runtimeMocks.startKustoQuery
 }));
-vi.mock('$lib/log-analytics/client', () => ({
+vi.mock('#lib/log-analytics/client.js', () => ({
 	loadLogAnalyticsSchema: runtimeMocks.loadLogAnalyticsSchema,
 	startLogAnalyticsQuery: runtimeMocks.startLogAnalyticsQuery
 }));
@@ -47,8 +47,8 @@ import {
 	releaseAllClusterRuntimes,
 	releaseClusterRuntime
 } from './cluster-runtime';
-import type { KustoClusterConnection } from '$lib/cluster/connections';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 const schema: KustoDatabaseSchema = {
 	memory: { name: 'memory', tables: [], functions: [] }

@@ -8,13 +8,13 @@ const schemaMocks = vi.hoisted(() => ({
 	loadEmulatedSchema: vi.fn()
 }));
 
-vi.mock('$lib/duckdb/lazy-client', () => ({
+vi.mock('#lib/duckdb/lazy-client.js', () => ({
 	checkpointDuckDb: schemaMocks.checkpointDuckDb,
 	createDuckDbDatabase: schemaMocks.createDuckDbDatabase,
 	dropDuckDbDatabase: schemaMocks.dropDuckDbDatabase,
 	executeDuckDbSql: schemaMocks.executeDuckDbSql
 }));
-vi.mock('$lib/emulation/cluster', () => ({
+vi.mock('#lib/emulation/cluster.js', () => ({
 	loadEmulatedSchema: schemaMocks.loadEmulatedSchema
 }));
 
@@ -22,7 +22,7 @@ import type {
 	CreateTablePlan,
 	TableMutationPlan,
 	TableSchemaSnapshot
-} from '$lib/kusto/table-management';
+} from '#lib/kusto/table-management.js';
 import {
 	createEmulatedDatabase,
 	createEmulatedTable,

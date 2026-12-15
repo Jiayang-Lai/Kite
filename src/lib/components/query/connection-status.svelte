@@ -4,10 +4,10 @@
 	import BinocularsIcon from '@lucide/svelte/icons/binoculars';
 	import PlugZapIcon from '@lucide/svelte/icons/plug-zap';
 
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
 
 	type ConnectionStatusProps = {
 		status: 'loading' | 'ready' | 'error';

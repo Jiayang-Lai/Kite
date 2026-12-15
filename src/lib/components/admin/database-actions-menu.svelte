@@ -3,8 +3,8 @@
 	import FilePenLineIcon from '@lucide/svelte/icons/file-pen-line';
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 
-	import { Button } from '$lib/components/ui/button';
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
 
 	type DatabaseAction = 'rename' | 'drop';
 

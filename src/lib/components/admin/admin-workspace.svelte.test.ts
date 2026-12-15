@@ -3,8 +3,8 @@ import { render } from 'vitest-browser-svelte';
 
 const runtimeMocks = vi.hoisted(() => ({ failingClusterName: undefined as string | undefined }));
 
-vi.mock('$lib/cluster/cluster-runtime', async (importOriginal) => {
-	const original = await importOriginal<typeof import('$lib/cluster/cluster-runtime')>();
+vi.mock('#lib/cluster/cluster-runtime.js', async (importOriginal) => {
+	const original = await importOriginal<typeof import('#lib/cluster/cluster-runtime.js')>();
 	return {
 		...original,
 		createConnectionRuntime: (cluster: Parameters<typeof original.createConnectionRuntime>[0]) => {

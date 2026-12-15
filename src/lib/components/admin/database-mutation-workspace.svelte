@@ -4,8 +4,8 @@
 	import DatabaseMutationDialog from './database-mutation-dialog.svelte';
 	import TableDropDialog from './table-drop-dialog.svelte';
 	import TableEditorDialog from './table-editor-dialog.svelte';
-	import type { createDatabaseMutationWorkspace } from '$lib/admin/database-mutation-workspace.svelte';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+	import type { createDatabaseMutationWorkspace } from '#lib/admin/database-mutation-workspace.svelte.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 	type Props = {
 		workspace: ReturnType<typeof createDatabaseMutationWorkspace>;

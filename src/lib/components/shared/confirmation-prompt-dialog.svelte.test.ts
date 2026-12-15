@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import { createConfirmationPrompt } from '$lib/app/confirmation-prompt.svelte';
+import { createConfirmationPrompt } from '#lib/app/confirmation-prompt.svelte.js';
 import ConfirmationPromptDialog from './confirmation-prompt-dialog.svelte';
 
 describe('ConfirmationPromptDialog', () => {

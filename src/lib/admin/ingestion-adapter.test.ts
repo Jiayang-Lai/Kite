@@ -1,16 +1,16 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { OperationCancelledError } from '$lib/types/query-result';
+import { OperationCancelledError } from '#lib/types/query-result.js';
 
 const mocks = vi.hoisted(() => ({
 	startEmulatedIngestion: vi.fn(),
 	startKustoManagementCommand: vi.fn()
 }));
 
-vi.mock('$lib/emulation/data-ingestion', () => ({
+vi.mock('#lib/emulation/data-ingestion.js', () => ({
 	startEmulatedIngestion: mocks.startEmulatedIngestion
 }));
-vi.mock('$lib/kusto/query-client', () => ({
+vi.mock('#lib/kusto/query-client.js', () => ({
 	startKustoManagementCommand: mocks.startKustoManagementCommand
 }));
 

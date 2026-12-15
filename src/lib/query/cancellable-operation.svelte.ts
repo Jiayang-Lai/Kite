@@ -1,4 +1,4 @@
-import type { CancellableExecution } from '$lib/types/query-result';
+import type { CancellableExecution } from '#lib/types/query-result.js';
 
 export type CancellableOperationContext = {
 	/** Whether this operation is still the latest one owned by its caller. */

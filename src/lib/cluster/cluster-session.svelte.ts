@@ -1,7 +1,7 @@
 import { getContext, setContext } from 'svelte';
 
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import type { QueryResult } from '$lib/types/query-result';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import type { QueryResult } from '#lib/types/query-result.js';
 
 const CLUSTER_SESSION = Symbol('cluster-session');
 

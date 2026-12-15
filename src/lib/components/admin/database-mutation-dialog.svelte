@@ -1,10 +1,10 @@
 <script lang="ts">
-	import ConfirmationDialog from '$lib/components/admin/confirmation-dialog.svelte';
-	import { Input } from '$lib/components/ui/input';
+	import ConfirmationDialog from '#lib/components/admin/confirmation-dialog.svelte';
+	import { Input } from '#lib/components/ui/input/index.js';
 	import type {
 		DatabaseMutationAction,
 		DatabaseMutationRequest
-	} from '$lib/admin/mutation-contracts';
+	} from '#lib/admin/mutation-contracts.js';
 
 	type DatabaseMutationDialogProps = {
 		open?: boolean;

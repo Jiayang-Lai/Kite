@@ -8,24 +8,24 @@
 	import { mode } from 'mode-watcher';
 	import { onDestroy } from 'svelte';
 
-	import MonacoEditor from '$lib/components/query/monaco-editor.svelte';
-	import QueryResults from '$lib/components/query/query-results.svelte';
-	import * as Alert from '$lib/components/ui/alert';
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import { Input } from '$lib/components/ui/input';
-	import * as Resizable from '$lib/components/ui/resizable';
-	import { createCancellableOperation } from '$lib/query/cancellable-operation.svelte';
-	import * as Select from '$lib/components/ui/select';
+	import MonacoEditor from '#lib/components/query/monaco-editor.svelte';
+	import QueryResults from '#lib/components/query/query-results.svelte';
+	import * as Alert from '#lib/components/ui/alert/index.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Card from '#lib/components/ui/card/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import * as Resizable from '#lib/components/ui/resizable/index.js';
+	import { createCancellableOperation } from '#lib/query/cancellable-operation.svelte.js';
+	import * as Select from '#lib/components/ui/select/index.js';
 	import {
 		isManagementCommand,
 		isReadOnlyManagementCommand,
 		startKustoManagementCommand
-	} from '$lib/kusto/query-client';
-	import { getErrorMessage } from '$lib/query/error-message';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-	import type { QueryResult } from '$lib/types/query-result';
+	} from '#lib/kusto/query-client.js';
+	import { getErrorMessage } from '#lib/query/error-message.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+	import type { QueryResult } from '#lib/types/query-result.js';
 	import type { PaneAPI } from 'paneforge';
 
 	type ManagementCommandWorkspaceProps = {

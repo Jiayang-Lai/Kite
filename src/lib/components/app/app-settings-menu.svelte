@@ -7,16 +7,16 @@
 	import LogInIcon from '@lucide/svelte/icons/log-in';
 	import LogOutIcon from '@lucide/svelte/icons/log-out';
 
-	import { azureMsalClientManager } from '$lib/azure-auth/msal-client-manager';
-	import { getAzureAuthenticationProfileStore } from '$lib/azure-auth/profile-store.svelte';
-	import { getClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-	import { getClusterSession } from '$lib/cluster/cluster-session.svelte';
-	import ThemeToggle from '$lib/components/shared/theme-toggle.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu';
-	import { Input } from '$lib/components/ui/input';
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import { azureMsalClientManager } from '#lib/azure-auth/msal-client-manager.js';
+	import { getAzureAuthenticationProfileStore } from '#lib/azure-auth/profile-store.svelte.js';
+	import { getClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import { getClusterSession } from '#lib/cluster/cluster-session.svelte.js';
+	import ThemeToggle from '#lib/components/shared/theme-toggle.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 
 	const sidebar = Sidebar.useSidebar();
 	const azureAuthenticationProfiles = getAzureAuthenticationProfileStore();
@@ -96,7 +96,7 @@
 		id: string;
 		tenantId: string;
 		clientId: string;
-		account?: import('$lib/cluster/connections').LogAnalyticsAccountBinding;
+		account?: import('#lib/cluster/connections.js').LogAnalyticsAccountBinding;
 	}) {
 		const account = profile.account;
 		return account
@@ -112,7 +112,7 @@
 		id: string;
 		tenantId: string;
 		clientId: string;
-		account?: import('$lib/cluster/connections').LogAnalyticsAccountBinding;
+		account?: import('#lib/cluster/connections.js').LogAnalyticsAccountBinding;
 	}) {
 		profileAuthenticationError = '';
 		const account = profile.account;
@@ -141,7 +141,7 @@
 		id: string;
 		tenantId: string;
 		clientId: string;
-		account?: import('$lib/cluster/connections').LogAnalyticsAccountBinding;
+		account?: import('#lib/cluster/connections.js').LogAnalyticsAccountBinding;
 	}) {
 		if (signingOutProfileId) return;
 		profileAuthenticationError = '';

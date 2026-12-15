@@ -14,7 +14,7 @@ class FakeWorker {
 	}
 }
 
-vi.mock('$lib/workers/kql-translator.worker?worker', () => ({ default: FakeWorker }));
+vi.mock('#lib/workers/kql-translator.worker.js?worker', () => ({ default: FakeWorker }));
 
 import {
 	disposeKqlTranslator,

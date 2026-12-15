@@ -15,27 +15,27 @@
 	import XIcon from '@lucide/svelte/icons/x';
 	import { onDestroy } from 'svelte';
 
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
-	import QueryResults from '$lib/components/query/query-results.svelte';
-	import * as Alert from '$lib/components/ui/alert';
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import { Input } from '$lib/components/ui/input';
-	import * as Resizable from '$lib/components/ui/resizable';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
-	import * as Select from '$lib/components/ui/select';
-	import * as Tabs from '$lib/components/ui/tabs';
-	import { Textarea } from '$lib/components/ui/textarea';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
+	import QueryResults from '#lib/components/query/query-results.svelte';
+	import * as Alert from '#lib/components/ui/alert/index.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Card from '#lib/components/ui/card/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import * as Resizable from '#lib/components/ui/resizable/index.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import * as Select from '#lib/components/ui/select/index.js';
+	import * as Tabs from '#lib/components/ui/tabs/index.js';
+	import { Textarea } from '#lib/components/ui/textarea/index.js';
 	import {
 		createDataIngestionController,
 		INLINE_DATA_MAX_LENGTH
-	} from '$lib/admin/data-ingestion-controller.svelte';
-	import { EMULATION_MAX_FILE_BYTES } from '$lib/admin/inline-file-ingestion';
-	import { formatBytes } from '$lib/kusto/inline-file';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
-	import { type KustoIngestionConfiguration } from '$lib/cluster/connections';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+	} from '#lib/admin/data-ingestion-controller.svelte.js';
+	import { EMULATION_MAX_FILE_BYTES } from '#lib/admin/inline-file-ingestion.js';
+	import { formatBytes } from '#lib/kusto/inline-file.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
+	import { type KustoIngestionConfiguration } from '#lib/cluster/connections.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 	import type { PaneAPI } from 'paneforge';
 
 	type DataIngestionWorkspaceProps = {

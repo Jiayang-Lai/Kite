@@ -3,8 +3,8 @@ import { render } from 'vitest-browser-svelte';
 
 const queryClientMocks = vi.hoisted(() => ({ startKustoManagementCommand: vi.fn() }));
 
-vi.mock('$lib/kusto/query-client', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/kusto/query-client')>()),
+vi.mock('#lib/kusto/query-client.js', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/kusto/query-client.js')>()),
 	startKustoManagementCommand: queryClientMocks.startKustoManagementCommand
 }));
 

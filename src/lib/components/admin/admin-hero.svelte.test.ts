@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
-import type { ConnectionCapabilities } from '$lib/cluster/connection-capabilities';
+import type { ConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
 import AdminHero from './admin-hero.svelte';
 
 const unavailableCapabilities: ConnectionCapabilities = {

@@ -2,10 +2,10 @@
 	import ArrowRightIcon from '@lucide/svelte/icons/arrow-right';
 	import { mode } from 'mode-watcher';
 
-	import type { QueryTab } from '$lib/cluster/cluster-session.svelte';
-	import MonacoEditor, { type EditorDiagnostic } from '$lib/components/query/monaco-editor.svelte';
-	import * as Select from '$lib/components/ui/select';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+	import type { QueryTab } from '#lib/cluster/cluster-session.svelte.js';
+	import MonacoEditor, { type EditorDiagnostic } from '#lib/components/query/monaco-editor.svelte';
+	import * as Select from '#lib/components/ui/select/index.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 	type QueryEditorSurfaceProps = {
 		activeTabId: string;

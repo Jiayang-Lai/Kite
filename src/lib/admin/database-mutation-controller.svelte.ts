@@ -1,5 +1,5 @@
-import type { ClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-import { createSchemaMutationAdapter } from '$lib/admin/schema-mutation-adapter';
+import type { ClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+import { createSchemaMutationAdapter } from '#lib/admin/schema-mutation-adapter.js';
 
 type DatabaseMutationControllerOptions = {
 	store: Pick<ClusterConnectionStore, 'clusters' | 'updateMockSchema'>;

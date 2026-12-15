@@ -1,9 +1,9 @@
-import type { KustoClusterConnection } from '$lib/cluster/connections';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 import type {
 	ExplorerExpansionChange,
 	ExplorerExpansionState
-} from '$lib/cluster/cluster-session.svelte';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+} from '#lib/cluster/cluster-session.svelte.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 export type ExplorerQuery = {
 	/** Optional persistent identity used by locally saved queries. */

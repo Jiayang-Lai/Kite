@@ -1,6 +1,6 @@
 <script lang="ts">
-	import ConfirmationDialog from '$lib/components/admin/confirmation-dialog.svelte';
-	import type { KustoClusterConnection } from '$lib/cluster/connections';
+	import ConfirmationDialog from '#lib/components/admin/confirmation-dialog.svelte';
+	import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 
 	type RemoveClusterDialogProps = {
 		open?: boolean;

@@ -4,6 +4,10 @@ All notable changes to Kite are recorded here. Kite follows [semantic versioning
 
 ## [Unreleased]
 
+### Changed
+
+- Kite is built with SvelteKit 3, so building it from source needs Node.js 22.17 or later.
+
 ### Security
 
 - The query editor now uses DOMPurify 3.5.1, which fixes two `SAFE_FOR_TEMPLATES` bypasses (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j) in the library the editor uses to sanitize hover and suggestion text.

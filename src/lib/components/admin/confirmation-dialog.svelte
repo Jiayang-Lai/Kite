@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { createAsyncDialogAction } from '$lib/admin/async-dialog-action.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import { Input } from '$lib/components/ui/input';
+	import { createAsyncDialogAction } from '#lib/admin/async-dialog-action.svelte.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
 	import type { Snippet } from 'svelte';
 
 	type ConfirmationDialogProps = {

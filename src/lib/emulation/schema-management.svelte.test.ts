@@ -5,20 +5,20 @@ import {
 	deletePersistentDuckDbStorage,
 	disposeDuckDb,
 	executeDuckDbSql
-} from '$lib/duckdb/query-client';
-import { loadEmulatedSchema } from '$lib/emulation/cluster';
+} from '#lib/duckdb/query-client.js';
+import { loadEmulatedSchema } from '#lib/emulation/cluster.js';
 import {
 	createEmulatedStorage,
 	registerEmulatedStorage,
 	unregisterEmulatedStorage
-} from '$lib/emulation/storage';
+} from '#lib/emulation/storage.js';
 import {
 	buildEditColumnPlan,
 	snapshotLoadedTable,
 	type CreateTablePlan,
 	type NewTableColumn,
 	type TableMutationPlan
-} from '$lib/kusto/table-management';
+} from '#lib/kusto/table-management.js';
 import {
 	createEmulatedDatabase,
 	createEmulatedTable,

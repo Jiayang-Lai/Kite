@@ -7,6 +7,8 @@ All notable changes to Kite are recorded here. Kite follows [semantic versioning
 ### Security
 
 - The query editor now uses DOMPurify 3.5.1, which fixes two `SAFE_FOR_TEMPLATES` bypasses (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j) in the library the editor uses to sanitize hover and suggestion text.
+- Local Kustainer connections now use axios 1.23.0, which fixes an uncaught exception from a prototype-polluted `unsubscribe` during fetch signal cleanup (GHSA-6746-99mh-37fc). The Azure Kusto SDK uses axios to send queries and commands.
+- semver, which the Azure Kusto SDK uses when checking tokens, is now 7.8.6, fixing a regular expression denial of service in range parsing (GHSA-rfgr-cjwv-66j6).
 
 ## [0.1.0]
 

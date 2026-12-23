@@ -7,13 +7,13 @@
 	import SquareTerminalIcon from '@lucide/svelte/icons/square-terminal';
 	import UploadIcon from '@lucide/svelte/icons/upload';
 
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
-	import * as Alert from '$lib/components/ui/alert';
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import type { ConnectionCapabilities } from '$lib/cluster/connection-capabilities';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
+	import * as Alert from '#lib/components/ui/alert/index.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Card from '#lib/components/ui/card/index.js';
+	import type { ConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
 
 	type AdminHeroProps = {
 		clusterName: string;

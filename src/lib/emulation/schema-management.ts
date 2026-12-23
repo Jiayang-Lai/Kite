@@ -3,13 +3,13 @@ import {
 	createDuckDbDatabase,
 	dropDuckDbDatabase,
 	executeDuckDbSql
-} from '$lib/duckdb/lazy-client';
-import { loadEmulatedSchema } from '$lib/emulation/cluster';
+} from '#lib/duckdb/lazy-client.js';
+import { loadEmulatedSchema } from '#lib/emulation/cluster.js';
 import {
 	qualifyDuckDbTable,
 	quoteDuckDbIdentifier,
 	quoteDuckDbString
-} from '$lib/emulation/sql-format';
+} from '#lib/emulation/sql-format.js';
 import {
 	compareTableSnapshots,
 	snapshotLoadedTable,
@@ -17,7 +17,7 @@ import {
 	type KustoScalarType,
 	type TableMutationPlan,
 	type TableSchemaSnapshot
-} from '$lib/kusto/table-management';
+} from '#lib/kusto/table-management.js';
 
 const KUSTO_TO_DUCKDB_TYPE: Record<KustoScalarType, string> = {
 	bool: 'BOOLEAN',

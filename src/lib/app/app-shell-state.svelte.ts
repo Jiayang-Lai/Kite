@@ -1,6 +1,6 @@
 import { getContext, setContext } from 'svelte';
 
-import { SIDEBAR_COOKIE_NAME } from '$lib/components/ui/sidebar/constants';
+import { SIDEBAR_COOKIE_NAME } from '#lib/components/ui/sidebar/constants.js';
 
 const APP_SHELL_STATE = Symbol('app-shell-state');
 

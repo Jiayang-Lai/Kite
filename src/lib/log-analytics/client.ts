@@ -1,14 +1,17 @@
-import { acquireLogAnalyticsToken } from '$lib/log-analytics/auth';
-import type { LogAnalyticsConnectionConfiguration } from '$lib/cluster/connections';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
-import type { LogAnalyticsQueryError, LogAnalyticsQueryStatistics } from '$lib/types/log-analytics';
+import { acquireLogAnalyticsToken } from '#lib/log-analytics/auth.js';
+import type { LogAnalyticsConnectionConfiguration } from '#lib/cluster/connections.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
+import type {
+	LogAnalyticsQueryError,
+	LogAnalyticsQueryStatistics
+} from '#lib/types/log-analytics.js';
 import {
 	OperationCancelledError,
 	QueryRequestError,
 	type QueryExecution,
 	type QueryResult
-} from '$lib/types/query-result';
-import { normalizeResultValue } from '$lib/query/result-value';
+} from '#lib/types/query-result.js';
+import { normalizeResultValue } from '#lib/query/result-value.js';
 
 const ENDPOINT = 'https://api.loganalytics.azure.com/v1/workspaces';
 const METADATA_ENDPOINT = 'https://api.loganalytics.io/v1';

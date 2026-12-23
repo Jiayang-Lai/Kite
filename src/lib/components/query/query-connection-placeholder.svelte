@@ -2,8 +2,8 @@
 	import LightbulbIcon from '@lucide/svelte/icons/lightbulb';
 	import RefreshCwIcon from '@lucide/svelte/icons/refresh-cw';
 
-	import { Button } from '$lib/components/ui/button';
-	import { Spinner } from '$lib/components/ui/spinner';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
 
 	type QueryConnectionPlaceholderProps = {
 		status: 'loading' | 'ready' | 'error';

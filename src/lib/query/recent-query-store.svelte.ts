@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { getContext, setContext } from 'svelte';
 
 const RECENT_QUERY_STORE = Symbol('recent-query-store');

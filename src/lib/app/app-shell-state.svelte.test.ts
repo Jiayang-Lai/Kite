@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest';
 
-import { SIDEBAR_COOKIE_NAME } from '$lib/components/ui/sidebar/constants';
+import { SIDEBAR_COOKIE_NAME } from '#lib/components/ui/sidebar/constants.js';
 import { getPersistedSidebarOpen } from './app-shell-state.svelte';
 
 describe('app shell sidebar preference', () => {

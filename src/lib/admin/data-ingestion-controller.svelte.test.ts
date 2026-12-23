@@ -6,17 +6,17 @@ const adapterMocks = vi.hoisted(() => ({
 	startKustoManagementCommand: vi.fn()
 }));
 
-vi.mock('$lib/admin/ingestion-adapter', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/admin/ingestion-adapter')>()),
+vi.mock('#lib/admin/ingestion-adapter.js', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/admin/ingestion-adapter.js')>()),
 	startIngestion: adapterMocks.startIngestion
 }));
 
-vi.mock('$lib/kusto/query-client', async (importOriginal) => ({
-	...(await importOriginal<typeof import('$lib/kusto/query-client')>()),
+vi.mock('#lib/kusto/query-client.js', async (importOriginal) => ({
+	...(await importOriginal<typeof import('#lib/kusto/query-client.js')>()),
 	startKustoManagementCommand: adapterMocks.startKustoManagementCommand
 }));
 
-import { OperationCancelledError, type QueryResult } from '$lib/types/query-result';
+import { OperationCancelledError, type QueryResult } from '#lib/types/query-result.js';
 import {
 	createDataIngestionController,
 	type DataIngestionController,

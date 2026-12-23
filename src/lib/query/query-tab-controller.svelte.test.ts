@@ -1,8 +1,8 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
-import type { ConfirmAction } from '$lib/app/confirmation-prompt.svelte';
-import { createClusterSession } from '$lib/cluster/cluster-session.svelte';
-import type { SavedQuery } from '$lib/query/saved-query-store.svelte';
+import type { ConfirmAction } from '#lib/app/confirmation-prompt.svelte.js';
+import { createClusterSession } from '#lib/cluster/cluster-session.svelte.js';
+import type { SavedQuery } from '#lib/query/saved-query-store.svelte.js';
 import { createQueryTabController } from './query-tab-controller.svelte';
 
 function createController(savedQueries: SavedQuery[] = []) {

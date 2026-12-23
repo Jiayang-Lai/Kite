@@ -1,6 +1,6 @@
 import { quoteKustoEntity, quoteKustoString } from './command-format';
-import type { KustoTable } from '$lib/types/kusto-schema';
-import type { QueryResult } from '$lib/types/query-result';
+import type { KustoTable } from '#lib/types/kusto-schema.js';
+import type { QueryResult } from '#lib/types/query-result.js';
 
 export const KUSTO_SCALAR_TYPES = [
 	'bool',

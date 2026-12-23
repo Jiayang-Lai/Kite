@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 
 import AppContextWrapper from '../../../../tests/fixtures/app-context-wrapper.svelte';
-import { AZURE_AUTHENTICATION_PROFILES_STORAGE_KEY } from '$lib/azure-auth/profile-store.svelte';
+import { AZURE_AUTHENTICATION_PROFILES_STORAGE_KEY } from '#lib/azure-auth/profile-store.svelte.js';
 import AddClusterDialog from './add-cluster-dialog.svelte';
 
 describe('AddClusterDialog', () => {

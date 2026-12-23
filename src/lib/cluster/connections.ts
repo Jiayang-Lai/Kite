@@ -1,5 +1,5 @@
-import type { EmulatedStorage } from '$lib/emulation/storage';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { EmulatedStorage } from '#lib/emulation/storage.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 /** Browser-visible endpoint for Kite's default Kusto connection. */
 export const DEFAULT_KUSTO_CLUSTER_URL = 'http://localhost:8080';

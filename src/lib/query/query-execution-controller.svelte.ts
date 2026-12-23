@@ -1,8 +1,8 @@
-import { createCancellableOperation } from '$lib/query/cancellable-operation.svelte';
-import type { QueryTab } from '$lib/cluster/cluster-session.svelte';
-import type { ConnectionRuntime } from '$lib/cluster/cluster-runtime';
-import type { RecentQueryStore } from '$lib/query/recent-query-store.svelte';
-import { QueryRequestError } from '$lib/types/query-result';
+import { createCancellableOperation } from '#lib/query/cancellable-operation.svelte.js';
+import type { QueryTab } from '#lib/cluster/cluster-session.svelte.js';
+import type { ConnectionRuntime } from '#lib/cluster/cluster-runtime.js';
+import type { RecentQueryStore } from '#lib/query/recent-query-store.svelte.js';
+import { QueryRequestError } from '#lib/types/query-result.js';
 
 type QueryExecutionControllerOptions = {
 	recentQueries: RecentQueryStore;

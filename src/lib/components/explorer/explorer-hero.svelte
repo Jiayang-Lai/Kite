@@ -7,17 +7,17 @@
 	import SearchIcon from '@lucide/svelte/icons/search';
 	import Table2Icon from '@lucide/svelte/icons/table-2';
 
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
 	import type {
 		ExplorerQuery,
 		ExplorerSelection
-	} from '$lib/components/query/database-explorer/cluster-explorer-types';
-	import { Badge } from '$lib/components/ui/badge';
-	import { Button } from '$lib/components/ui/button';
-	import * as Card from '$lib/components/ui/card';
-	import { Input } from '$lib/components/ui/input';
-	import type { EmulatedStorage } from '$lib/emulation/storage';
-	import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+	} from '#lib/components/query/database-explorer/cluster-explorer-types.js';
+	import { Badge } from '#lib/components/ui/badge/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Card from '#lib/components/ui/card/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import type { EmulatedStorage } from '#lib/emulation/storage.js';
+	import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 	type SchemaResult = ExplorerSelection & {
 		kind: 'database' | 'table' | 'function';

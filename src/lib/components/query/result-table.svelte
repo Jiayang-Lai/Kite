@@ -6,8 +6,8 @@
 	import { tick } from 'svelte';
 	import { get } from 'svelte/store';
 
-	import type { QueryResult } from '$lib/types/query-result';
-	import { cn } from '$lib/utils';
+	import type { QueryResult } from '#lib/types/query-result.js';
+	import { cn } from '#lib/utils.js';
 
 	type ResultTableProps = {
 		result: QueryResult;

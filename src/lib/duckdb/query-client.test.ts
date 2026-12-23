@@ -32,14 +32,14 @@ vi.mock('@duckdb/duckdb-wasm', () => ({
 	DuckDBDataProtocol: { BROWSER_FILEREADER: 1, HTTP: 2 }
 }));
 vi.mock('#kite-duckdb-bundles', () => ({ default: {} }));
-vi.mock('$lib/emulation/storage', () => ({
+vi.mock('#lib/emulation/storage.js', () => ({
 	getEmulatedStorage: () => ({ mode: 'memory' })
 }));
 vi.mock('./result', () => ({
 	materializeDuckDbResult: duckDbMocks.materializeDuckDbResult
 }));
 
-import { OperationCancelledError } from '$lib/types/query-result';
+import { OperationCancelledError } from '#lib/types/query-result.js';
 import { executeDuckDbSql, startDuckDbFileQuery } from './query-client';
 
 function deferred<T>() {

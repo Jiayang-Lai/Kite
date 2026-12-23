@@ -6,8 +6,8 @@
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 	import { Collapsible } from 'bits-ui';
 
-	import SidebarRowOverflowMenu from '$lib/components/shared/sidebar-row-overflow-menu.svelte';
-	import * as Sidebar from '$lib/components/ui/sidebar';
+	import SidebarRowOverflowMenu from '#lib/components/shared/sidebar-row-overflow-menu.svelte';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
 	import type { ExplorerQuery } from './cluster-explorer-types';
 
 	const MAX_VISIBLE_SAVED_QUERIES = 3;

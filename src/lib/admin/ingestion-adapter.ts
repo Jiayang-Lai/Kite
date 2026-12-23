@@ -1,10 +1,10 @@
 import {
 	startEmulatedIngestion,
 	type EmulatedIngestionRequest
-} from '$lib/emulation/data-ingestion';
-import { startKustoManagementCommand } from '$lib/kusto/query-client';
-import { getErrorMessage } from '$lib/query/error-message';
-import { isOperationCancelled, type QueryExecution } from '$lib/types/query-result';
+} from '#lib/emulation/data-ingestion.js';
+import { startKustoManagementCommand } from '#lib/kusto/query-client.js';
+import { getErrorMessage } from '#lib/query/error-message.js';
+import { isOperationCancelled, type QueryExecution } from '#lib/types/query-result.js';
 
 export type IngestionRequest =
 	| { kind: 'emulated'; request: EmulatedIngestionRequest }

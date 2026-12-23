@@ -1,6 +1,6 @@
-import type { ConfirmAction } from '$lib/app/confirmation-prompt.svelte';
-import type { ClusterSession, QueryTab } from '$lib/cluster/cluster-session.svelte';
-import type { SavedQueryStore } from '$lib/query/saved-query-store.svelte';
+import type { ConfirmAction } from '#lib/app/confirmation-prompt.svelte.js';
+import type { ClusterSession, QueryTab } from '#lib/cluster/cluster-session.svelte.js';
+import type { SavedQueryStore } from '#lib/query/saved-query-store.svelte.js';
 
 export type ComparisonSide = 'left' | 'right';
 

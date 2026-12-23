@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ConfirmationDialog from '$lib/components/admin/confirmation-dialog.svelte';
+	import ConfirmationDialog from '#lib/components/admin/confirmation-dialog.svelte';
 
 	type TableDropDialogProps = {
 		open?: boolean;

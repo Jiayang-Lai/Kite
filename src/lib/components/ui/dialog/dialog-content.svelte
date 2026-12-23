@@ -3,8 +3,8 @@
 	import { Dialog as DialogPrimitive } from 'bits-ui';
 	import type { ComponentProps, Snippet } from 'svelte';
 
-	import { Button } from '$lib/components/ui/button';
-	import { cn, type WithoutChildrenOrChild } from '$lib/utils';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { cn, type WithoutChildrenOrChild } from '#lib/utils.js';
 	import DialogOverlay from './dialog-overlay.svelte';
 	import DialogPortal from './dialog-portal.svelte';
 

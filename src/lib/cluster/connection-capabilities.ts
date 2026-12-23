@@ -1,4 +1,4 @@
-import type { KustoClusterConnection } from '$lib/cluster/connections';
+import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 
 export type DatabaseCapabilities = {
 	create: boolean;

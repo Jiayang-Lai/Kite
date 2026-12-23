@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { getContext, setContext } from 'svelte';
 
 import {
@@ -6,20 +6,20 @@ import {
 	getKustoClusters,
 	MOCK_KUSTO_CLUSTER_URL,
 	type KustoClusterConnection
-} from '$lib/cluster/connections';
+} from '#lib/cluster/connections.js';
 import {
 	createStarterMockSchema,
 	getMockClusterSchema,
 	normalizeMockSchema
-} from '$lib/cluster/mock-cluster-schema';
+} from '#lib/cluster/mock-cluster-schema.js';
 import {
 	createEmulatedStorage,
 	normalizeEmulatedStorage,
 	registerEmulatedStorage,
 	unregisterEmulatedStorage,
 	type EmulatedStorageMode
-} from '$lib/emulation/storage';
-import type { KustoDatabaseSchema } from '$lib/types/kusto-schema';
+} from '#lib/emulation/storage.js';
+import type { KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 
 const CLUSTER_CONNECTION_STORE = Symbol('cluster-connection-store');
 const STORAGE_KEY = 'kite:cluster-connections:v1';

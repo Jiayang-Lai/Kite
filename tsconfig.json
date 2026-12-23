@@ -1,20 +1,15 @@
 {
-	"extends": "./.svelte-kit/tsconfig.json",
+	"extends": "$app/tsconfig",
 	"compilerOptions": {
 		"rewriteRelativeImportExtensions": true,
-		"allowJs": true,
-		"checkJs": true,
-		"esModuleInterop": true,
-		"forceConsistentCasingInFileNames": true,
-		"resolveJsonModule": true,
-		"skipLibCheck": true,
 		"sourceMap": true,
-		"strict": true,
-		"moduleResolution": "bundler"
-	}
-	// Path aliases are handled by https://svelte.dev/docs/kit/configuration#alias
-	// except $lib which is handled by https://svelte.dev/docs/kit/configuration#files
-	//
-	// To make changes to top-level options such as include and exclude, we recommend extending
-	// the generated config; see https://svelte.dev/docs/kit/configuration#typescript
+		"strict": true
+	},
+	// `$app/tsconfig` sets no `include` or `exclude`. These keep the files SvelteKit 2's generated
+	// config checked. Kite has no service worker; the exclusion keeps one out of the DOM project.
+	"include": ["src", "tests", "vite.config.ts"],
+	"exclude": ["src/service-worker"]
+	// `$app/tsconfig` is written to node_modules by `svelte-kit sync` and sets the recommended
+	// options, including `allowJs`, `checkJs`, `esModuleInterop` and `moduleResolution`. Aliases are
+	// declared in package.json `imports` (`#lib`) or https://svelte.dev/docs/kit/configuration#alias
 }

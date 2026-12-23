@@ -1,9 +1,9 @@
 import { describe, expect, it, vi } from 'vitest';
 
 import { createQueryExecutionController } from './query-execution-controller.svelte';
-import type { QueryTab } from '$lib/cluster/cluster-session.svelte';
-import { LogAnalyticsQueryRequestError } from '$lib/log-analytics/client';
-import type { QueryResult } from '$lib/types/query-result';
+import type { QueryTab } from '#lib/cluster/cluster-session.svelte.js';
+import { LogAnalyticsQueryRequestError } from '#lib/log-analytics/client.js';
+import type { QueryResult } from '#lib/types/query-result.js';
 
 const result = (clientRequestId: string): QueryResult => ({
 	columns: [],

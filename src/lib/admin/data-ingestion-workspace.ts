@@ -5,11 +5,14 @@ import {
 	resolveMountedFilePath,
 	resolveRemoteFileUrl,
 	type MountedFileFormat
-} from '$lib/kusto/ingestion';
-import { describeEmulatedRemoteUrl, resolveEmulatedRemoteUrl } from '$lib/emulation/data-ingestion';
-import type { KustoIngestionConfiguration } from '$lib/cluster/connections';
-import type { InlineCsvPlan } from '$lib/kusto/inline-file';
-import type { KustoColumn } from '$lib/types/kusto-schema';
+} from '#lib/kusto/ingestion.js';
+import {
+	describeEmulatedRemoteUrl,
+	resolveEmulatedRemoteUrl
+} from '#lib/emulation/data-ingestion.js';
+import type { KustoIngestionConfiguration } from '#lib/cluster/connections.js';
+import type { InlineCsvPlan } from '#lib/kusto/inline-file.js';
+import type { KustoColumn } from '#lib/types/kusto-schema.js';
 
 export type IngestionSourceMode = 'inline' | 'inline-file' | 'file' | 'remote-file';
 export type InlineFileState =

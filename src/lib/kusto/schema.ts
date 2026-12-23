@@ -1,4 +1,4 @@
-import type { KustoDatabase, KustoDatabaseSchema } from '$lib/types/kusto-schema';
+import type { KustoDatabase, KustoDatabaseSchema } from '#lib/types/kusto-schema.js';
 import type { Database, EngineSchema } from '@kusto/monaco-kusto';
 
 /**

@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) 22 or later
+- [Node.js](https://nodejs.org/) 22.17 or later
 - npm
 - Optional: a local Kustainer instance for executing Kusto queries
 - Optional: the .NET 10 SDK and `wasm-tools` workload for rebuilding the KQL translator

@@ -2,7 +2,7 @@
 	import { ModeWatcher } from 'mode-watcher';
 
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.ico';
+	import favicon from '#lib/assets/favicon.ico';
 
 	let { children } = $props();
 </script>

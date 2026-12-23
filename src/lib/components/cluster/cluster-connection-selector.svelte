@@ -11,20 +11,20 @@
 	import Settings2Icon from '@lucide/svelte/icons/settings-2';
 	import { onMount } from 'svelte';
 
-	import AddClusterDialog from '$lib/components/cluster/add-cluster-dialog.svelte';
-	import EmulatedStorageBadge from '$lib/components/cluster/emulated-storage-badge.svelte';
-	import { getAzureAuthenticationProfileStore } from '$lib/azure-auth/profile-store.svelte';
-	import ManageClustersDialog from '$lib/components/cluster/manage-clusters-dialog.svelte';
-	import RemoveClusterDialog from '$lib/components/cluster/remove-cluster-dialog.svelte';
-	import * as DropdownMenu from '$lib/components/ui/dropdown-menu';
-	import * as Dialog from '$lib/components/ui/dialog';
-	import * as Select from '$lib/components/ui/select';
-	import { Button } from '$lib/components/ui/button';
-	import * as Sidebar from '$lib/components/ui/sidebar';
-	import { Spinner } from '$lib/components/ui/spinner';
-	import * as Tooltip from '$lib/components/ui/tooltip';
-	import type { NewClusterConnection } from '$lib/cluster/cluster-connection-store.svelte';
-	import type { KustoClusterConnection } from '$lib/cluster/connections';
+	import AddClusterDialog from '#lib/components/cluster/add-cluster-dialog.svelte';
+	import EmulatedStorageBadge from '#lib/components/cluster/emulated-storage-badge.svelte';
+	import { getAzureAuthenticationProfileStore } from '#lib/azure-auth/profile-store.svelte.js';
+	import ManageClustersDialog from '#lib/components/cluster/manage-clusters-dialog.svelte';
+	import RemoveClusterDialog from '#lib/components/cluster/remove-cluster-dialog.svelte';
+	import * as DropdownMenu from '#lib/components/ui/dropdown-menu/index.js';
+	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	import * as Select from '#lib/components/ui/select/index.js';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import * as Sidebar from '#lib/components/ui/sidebar/index.js';
+	import { Spinner } from '#lib/components/ui/spinner/index.js';
+	import * as Tooltip from '#lib/components/ui/tooltip/index.js';
+	import type { NewClusterConnection } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import type { KustoClusterConnection } from '#lib/cluster/connections.js';
 
 	const sidebar = Sidebar.useSidebar();
 	const azureAuthenticationProfiles = getAzureAuthenticationProfileStore();

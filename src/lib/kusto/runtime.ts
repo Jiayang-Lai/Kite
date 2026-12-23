@@ -42,7 +42,7 @@ export async function loadKustoRuntime() {
 	browserWindow.__kiteMonacoEsmPromise = (async () => {
 		const [{ default: EditorWorker }, { default: KustoWorker }] = await Promise.all([
 			import('monaco-editor/esm/vs/editor/editor.worker?worker'),
-			import('$lib/workers/kusto.worker?worker')
+			import('#lib/workers/kusto.worker.js?worker')
 		]);
 
 		browserWindow.MonacoEnvironment = {
@@ -54,7 +54,7 @@ export async function loadKustoRuntime() {
 		// This must be one ordered ESM import. Monaco's suggestion contribution
 		// registers ISuggestMemories as a standalone service during module
 		// evaluation, before the first call to `monaco.editor.create`.
-		const { monaco, kusto: importedKusto } = await import('$lib/kusto/monaco-integration');
+		const { monaco, kusto: importedKusto } = await import('#lib/kusto/monaco-integration.js');
 		const kusto = importedKusto as KustoApi;
 		configureKustoDocumentation(kusto);
 		return { monaco, kusto };

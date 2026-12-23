@@ -9,29 +9,29 @@
 	import Trash2Icon from '@lucide/svelte/icons/trash-2';
 	import { onDestroy } from 'svelte';
 
-	import ColumnActionsMenu from '$lib/components/admin/column-actions-menu.svelte';
-	import DatabaseActionsMenu from '$lib/components/admin/database-actions-menu.svelte';
-	import DatabaseMutationWorkspace from '$lib/components/admin/database-mutation-workspace.svelte';
-	import { getClusterConnectionStore } from '$lib/cluster/cluster-connection-store.svelte';
-	import { getConnectionCapabilities } from '$lib/cluster/connection-capabilities';
-	import { createDatabaseMutationWorkspace } from '$lib/admin/database-mutation-workspace.svelte';
+	import ColumnActionsMenu from '#lib/components/admin/column-actions-menu.svelte';
+	import DatabaseActionsMenu from '#lib/components/admin/database-actions-menu.svelte';
+	import DatabaseMutationWorkspace from '#lib/components/admin/database-mutation-workspace.svelte';
+	import { getClusterConnectionStore } from '#lib/cluster/cluster-connection-store.svelte.js';
+	import { getConnectionCapabilities } from '#lib/cluster/connection-capabilities.js';
+	import { createDatabaseMutationWorkspace } from '#lib/admin/database-mutation-workspace.svelte.js';
 	import type {
 		ExplorerExpansionChange,
 		ExplorerExpansionState
-	} from '$lib/cluster/cluster-session.svelte';
-	import DatabaseSchema from '$lib/components/cluster/database-schema.svelte';
-	import { Button } from '$lib/components/ui/button';
-	import { Input } from '$lib/components/ui/input';
-	import { ScrollArea } from '$lib/components/ui/scroll-area';
-	import { Skeleton } from '$lib/components/ui/skeleton';
-	import * as Tooltip from '$lib/components/ui/tooltip';
-	import { buildAvroDatabaseExport, buildAvroTableSchema } from '$lib/kusto/avro-table-template';
+	} from '#lib/cluster/cluster-session.svelte.js';
+	import DatabaseSchema from '#lib/components/cluster/database-schema.svelte';
+	import { Button } from '#lib/components/ui/button/index.js';
+	import { Input } from '#lib/components/ui/input/index.js';
+	import { ScrollArea } from '#lib/components/ui/scroll-area/index.js';
+	import { Skeleton } from '#lib/components/ui/skeleton/index.js';
+	import * as Tooltip from '#lib/components/ui/tooltip/index.js';
+	import { buildAvroDatabaseExport, buildAvroTableSchema } from '#lib/kusto/avro-table-template.js';
 	import type {
 		KustoColumn,
 		KustoDatabase,
 		KustoDatabaseSchema,
 		KustoTable
-	} from '$lib/types/kusto-schema';
+	} from '#lib/types/kusto-schema.js';
 
 	type DatabaseManagementProps = {
 		databases?: KustoDatabaseSchema;

@@ -1,4 +1,4 @@
-import { KUSTO_DOCUMENTATION_PATHS } from '$lib/generated/kusto-documentation-index';
+import { KUSTO_DOCUMENTATION_PATHS } from '#lib/generated/kusto-documentation-index.js';
 
 import type { KustoApi, MonacoApi } from './runtime';
 

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ConfirmationPrompt } from '$lib/app/confirmation-prompt.svelte';
-	import ConfirmationDialog from '$lib/components/admin/confirmation-dialog.svelte';
+	import type { ConfirmationPrompt } from '#lib/app/confirmation-prompt.svelte.js';
+	import ConfirmationDialog from '#lib/components/admin/confirmation-dialog.svelte';
 
 	let { prompt }: { prompt: ConfirmationPrompt } = $props();
 </script>

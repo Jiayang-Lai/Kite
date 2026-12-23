@@ -1,15 +1,15 @@
-import type { ConfirmAction } from '$lib/app/confirmation-prompt.svelte';
-import type { ClusterSession } from '$lib/cluster/cluster-session.svelte';
-import { createConnectionRuntime } from '$lib/cluster/cluster-runtime';
+import type { ConfirmAction } from '#lib/app/confirmation-prompt.svelte.js';
+import type { ClusterSession } from '#lib/cluster/cluster-session.svelte.js';
+import { createConnectionRuntime } from '#lib/cluster/cluster-runtime.js';
 import {
 	getPersistedActiveClusterId,
 	persistActiveClusterId
-} from '$lib/cluster/active-cluster-preference';
+} from '#lib/cluster/active-cluster-preference.js';
 import type {
 	ClusterConnectionStore,
 	NewClusterConnection
-} from '$lib/cluster/cluster-connection-store.svelte';
-import { getErrorMessage } from '$lib/query/error-message';
+} from '#lib/cluster/cluster-connection-store.svelte.js';
+import { getErrorMessage } from '#lib/query/error-message.js';
 import {
 	discardRemovedClusterCleanup,
 	retryRemovedClusterCleanups,
